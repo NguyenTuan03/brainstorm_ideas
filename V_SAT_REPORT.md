@@ -10,7 +10,7 @@ Mỗi con số thuộc một trong ba loại. **Đo** là chạy thử thật tr
 
 | Câu hỏi | Trả lời |
 |---|---|
-| Có nên làm không? | Nên bán thử bằng tay cho 10 người. Chưa nên làm web. Chưa nên coi là thu nhập chính |
+| Có nên làm không? | Nên phỏng vấn, rồi bán thử bằng tay cho 10 người. Chưa nên làm web. Chưa nên coi là thu nhập chính |
 | Railway tốn bao nhiêu? | Khoảng 131.000 tới 154.000đ một tháng, dù có 10 hay 1.000 khách. Lúc thử tay: 0đ |
 | Gọi API có tốn không? | Có, nhưng rất ít: khoảng 360 tới 590đ một khách với model rẻ |
 | Mỗi đơn 99.000đ còn lại bao nhiêu? | Khoảng 68.500đ tiền mặt, nếu tốn 25.000đ để có một khách |
@@ -22,12 +22,14 @@ Mỗi con số thuộc một trong ba loại. **Đo** là chạy thử thật tr
 
 ### Claude
 
-**Bán thử bằng tay: nên làm. Làm web và mở Railway: chưa. Trông vào riêng V-SAT làm thu nhập chính: không.**
+**Phỏng vấn rồi bán thử bằng tay: nên làm. Làm web và mở Railway: chưa. Trông vào riêng V-SAT làm thu nhập chính: không.**
 
 - Máy chủ và AI rẻ tới mức không còn là lý do để làm hay dừng.
-- Ba câu hỏi chưa có lời giải mới quyết định: có ai trả 99.000đ khi đã có đề miễn phí không, tốn bao nhiêu để có một khách, và kho câu hỏi có sạch lỗi không.
-- Điểm khác biệt đang hẹp. "AI chỉ ra lỗi sai" thì đối thủ đã có. Chỗ còn lại là gộp lỗi qua nhiều bài, giao câu mới đúng lỗi đó, rồi đo lại sau 7 ngày.
+- Ba câu hỏi chưa có lời giải mới quyết định: có ai trả 99.000đ khi đã có web ôn câu sai miễn phí không, tốn bao nhiêu để có một khách, và kho câu hỏi có sạch lỗi không.
+- Điểm khác biệt rất hẹp. Chỉ ra lỗi, ôn câu sai, luyện phần yếu mỗi ngày đều đã có người làm, có nơi còn miễn phí. Chỗ còn lại là gộp cùng một kiểu lỗi qua nhiều bài, rồi dùng câu mới để cho thấy lỗi đó đã hết sau 7 ngày.
+- Có sản phẩm chưa chắc có người dùng. Một web miễn phí gần giống ý tưởng này mới có khoảng 90 lượt làm bài công khai trên 89 đề.
 - Lý do đáng thử: tám đợt thi một năm nên biết kết quả nhanh, và kho câu đúng/sai dùng lại được cho thi tốt nghiệp với hơn 1,2 triệu thí sinh.
+- Nói thẳng: nhiều khả năng sẽ dừng ngay ở lượt thử đầu. Đây là phán đoán của Claude, không phải số đo. Vì vậy việc đầu tiên là phỏng vấn, chưa tốn đồng nào.
 - Chỉ làm web khi hai nhóm khách liên tiếp đạt đủ ba điều: từ 5 trên 10 người trả tiền, ít nhất 70% người mua học đủ 5 ngày và giảm lỗi, còn ít nhất 25.000đ mỗi đơn sau mọi chi phí theo đơn.
 
 ### Codex
@@ -46,7 +48,7 @@ _Chưa có phán quyết chính thức. Đây là nhận định sơ bộ Codex 
 | Tìm khách 25.000đ | Không có nguồn. Chỉ hợp lý với kênh miễn phí | Chưa có căn cứ |
 | Còn 65.000đ mỗi đơn | Sửa đầu vào thì ra 68.550đ | Gần đúng, nhưng do các sai số bù nhau và quên tiền hoàn |
 | Giáo viên chỉ cần nếu muốn kiểm kho câu | Thử soạn 12 câu bằng AI: 1 câu sai đáp án | Bắt buộc có người duyệt một lần trước khi bán |
-| Khả năng khác biệt 7/10 | Một đối thủ đã có AI chỉ ra kiểu lỗi trong từng câu Toán, một đối thủ khác tự phân tích câu sai | Claude chấm 4/10 |
+| Khả năng khác biệt 7/10 | Một đối thủ đã có AI chỉ ra kiểu lỗi trong từng câu Toán. Một web miễn phí đã có ôn câu sai và luyện phần yếu mỗi ngày | Claude chấm 3/10 |
 | Ở bản tính lại: mỗi lượt gọi AI trả 350 tới 650 token | Đo: trung bình 1.900 tới 2.800, vì model suy nghĩ trước khi trả lời | Thấp 4 tới 5 lần, tổng tiền vẫn nhỏ |
 | Ở bản tính lại: Railway mức giữa 378.000đ một tháng | Đo: app nhỏ và Postgres dùng khoảng 0,2 GB RAM | Cao khoảng 2,5 lần so với nhu cầu lúc đầu |
 | 344.203 lượt thi, Toán 92.173, tám đợt | Khớp trang gốc [1] | Đúng |
@@ -138,6 +140,7 @@ Vậy model rẻ đủ dùng để giải thích. Câu kết luận "đã giảm
 - Một bạn chỉ yếu một kiểu lỗi cần tới 21 câu mới của đúng kiểu đó trong 7 ngày. Kho 100 câu rải đều 12 kiểu sẽ cạn sau hai, ba ngày.
 - Nên bắt đầu với **3 kiểu lỗi, khoảng 81 câu**: 63 câu luyện và 18 câu cho hai bài kiểm tra. Bản nhỏ nhất là 2 kiểu lỗi, 60 câu.
 - Tiền duyệt, giả định 10 phút một câu và 120.000đ một giờ: 60 câu 1,2 triệu, 81 câu 1,6 triệu, 150 câu 3 triệu, 400 câu 8 triệu.
+- Mức 120.000đ một giờ đã chừa rộng. HOCMAI và Galaxy tuyển biên tập viên Toán THPT 9 tới 12 triệu một tháng, tính ra khoảng 51.000 tới 68.000đ một giờ [32]. Nếu giáo viên lấy 200.000đ một giờ thì 150 câu tốn thêm khoảng 2,2 triệu.
 - Giá thuê soạn thấy được trên một tin tuyển tháng 3/2026: 500.000đ cho bài 12 tới 30 câu THPT, tức 16.700 tới 41.700đ một câu [10]. Việc đó khác V-SAT nên chỉ để tham khảo.
 - Trong đêm, AI soạn thử 12 câu, 48 ý. Kiểm lại bằng tính toán thấy 1 ý sai đáp án. Học sinh trả tiền mà gặp đáp án sai thì mất luôn niềm tin, nên phải kiểm từng câu.
 - Chỉ dùng câu tự viết hoặc có giấy phép bằng văn bản. Không chép đề của trang khác, không xin học sinh chép đề thi thật.
@@ -149,8 +152,17 @@ Vậy model rẻ đủ dùng để giải thích. Câu kết luận "đã giảm
 | luyenthivsat.com [11] | 39.000đ một môn, thấy ngày 23/12 | Kho đề, chấm điểm, xem lại bài |
 | Thi Trên Máy Tính [12] | Có đề miễn phí, đề lẻ 15.000đ | AI tên Mầm chỉ ra kiểu lỗi trong từng câu, bản mẫu là lỗi đổi dấu. Báo cáo điểm mạnh điểm yếu. Theo dõi tiến độ miễn phí |
 | Học Thông Minh [13] | 499.000đ khoá Toán V-SAT | Tự phân tích câu sai và gợi ý bài giảng tương ứng |
+| Mathstudy.vn [33] | Đang miễn phí, sắp có gói trả phí | Thi tốt nghiệp, chưa có V-SAT. Bài đầu vào, mỗi ngày 30 phút ôn câu sai và phần yếu, mỗi tuần một đề. Chấm câu đúng/sai theo thang thật |
+| Học liệu STEAM của Losan [34] | Miễn phí | Chấm bài, giải thích từng câu, đưa câu tương tự để làm thêm |
 
-Trên trang công khai chưa thấy bên nào làm trọn ba việc: **gộp kiểu lỗi qua nhiều bài, giao câu mới đúng kiểu lỗi đó, rồi đo lại sau 7 ngày** xem lỗi đã hết chưa. Đó là chỗ nên nhắm. Hai lưu ý: chưa ai trong hai bên mua để dùng bên trong các trang này, và Thi Trên Máy Tính có đủ dữ liệu để thêm tính năng đó nếu muốn.
+**Phần lớn gói này đã có người làm miễn phí.** Hai thứ chưa thấy trên các trang công khai:
+
+- **Gộp cùng một kiểu lỗi qua nhiều bài.** Mầm gọi tên lỗi của từng câu, Mathstudy gộp theo chuyên đề. Chưa thấy nơi nào nói "trong ba bài gần nhất, em quên loại nghiệm 4 lần".
+- **Đo lại đúng kiểu lỗi đó bằng câu mới sau 7 ngày**, khớp với lịch các đợt V-SAT.
+
+Đó là chỗ nên nhắm, nhưng nó hẹp. Thi Trên Máy Tính đã có tên lỗi của từng câu nên muốn thêm phần gộp cũng không khó. Chưa ai trong hai bên mua để dùng bên trong các trang này.
+
+**Bài học từ Mathstudy.** Web này làm kỹ, miễn phí, và nói đúng câu "Câu đã sai một lần, lần sau gặp lại vẫn sai". Đề được đăng từ cuối tháng 9/2026. Tới ngày 24/12, 89 đề Toán 12 và thi thử đang hiện có tổng cộng khoảng 90 lượt làm công khai. Vậy chỗ khó là đưa học sinh tới, không phải làm ra sản phẩm.
 
 ## Tìm khách
 
@@ -327,7 +339,7 @@ Việc đáng hỏi người có chuyên môn nhất là **gói tự học máy 
 | 24/12 | Xin phép quản trị viên các nhóm. Tìm một giáo viên Toán nhận duyệt 60 câu | Không tìm được người duyệt trước 2/1 |
 | 25 hoặc 28/12 | Nộp hồ sơ hộ kinh doanh, có kết quả trong 3 ngày làm việc. Gửi câu hỏi về dạy thêm cho Sở Giáo dục và Đào tạo | |
 | 25 tới 28/12 | Đăng khảo sát sau giờ thi, lấy 15 phản hồi hợp lệ | |
-| 28/12 tới 3/1 | Phỏng vấn 3 tới 5 bạn. Chọn 2 hoặc 3 kiểu lỗi được nhắc nhiều nhất. Soạn 60 câu, duyệt trước 18 câu cho hai bài kiểm tra | Hầu như không ai tự nhắc tới lỗi lặp lại |
+| 28/12 tới 3/1 | Phỏng vấn 3 tới 5 bạn. Cho xem Mathstudy và Mầm rồi hỏi vì sao vẫn cần thêm một gói trả tiền. Chọn 2 hoặc 3 kiểu lỗi được nhắc nhiều nhất. Soạn 60 câu, duyệt trước 18 câu cho hai bài kiểm tra | Hầu như không ai tự nhắc tới lỗi lặp lại, hoặc không ai nói được vì sao web miễn phí chưa đủ |
 | 28/12 tới 8/1 | Mời 10 người đúng đối tượng, giá thật 99.000đ. Bạn nào dưới 18 tuổi thì xin phụ huynh đồng ý | 0 tới 2 người trả đủ tiền |
 | Khi đủ 3 người trả tiền | Duyệt tiếp 42 câu luyện | |
 | 6 tới 14/1 | Chạy tay bằng Google Form và Zalo. Ghi giờ công từng khách | |
@@ -338,7 +350,7 @@ Việc đáng hỏi người có chuyên môn nhất là **gói tự học máy 
 ## Chưa biết
 
 - Bao nhiêu người thật sự thi lại Toán. Số công bố là lượt thi, không phải số người.
-- Có ai chịu trả 99.000đ khi đã có kho đề 39.000đ và đề miễn phí không.
+- Có ai chịu trả 99.000đ khi đã có kho đề 39.000đ và web ôn câu sai miễn phí không.
 - Bảy ngày luyện có làm giảm lỗi lặp không.
 - Trường nào còn nhận V-SAT năm 2027 và 2028.
 
@@ -382,3 +394,6 @@ Việc đáng hỏi người có chuyên môn nhất là **gói tự học máy 
 29. [Luật Sở hữu trí tuệ, bản hợp nhất, điều 25](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/160-vbhn-vpqh.signed.pdf)
 30. [Giá tên miền bán lẻ, Sapo](https://sapo.vn/bang-gia-dang-ky-ten-mien.html)
 31. [Luật Thương mại điện tử 122/2025, điều 3, 11, 15 và 16](https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/27/122signed-17694826033991158478619.pdf)
+32. [Tin tuyển biên tập viên Toán THPT, 123job, tháng 12/2026](https://123job.vn/t/bien-tap-vien-mon-toan)
+33. [Mathstudy.vn](https://mathstudy.vn/), [lộ trình](https://mathstudy.vn/lo-trinh/), [chính sách hoàn tiền, ghi rõ chưa bán gói trả phí](https://mathstudy.vn/chinh-sach-hoan-tien/), [danh sách đề Toán 12 kèm số lượt làm](https://mathstudy.vn/toan-12/)
+34. [Đề thi, Học liệu STEAM](https://hoclieusteam.com/exam)
