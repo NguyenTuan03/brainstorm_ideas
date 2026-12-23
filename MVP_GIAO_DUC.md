@@ -89,6 +89,8 @@ Khách ở đây là học sinh hoặc phụ huynh, tự quyết và tự trả.
 
 ## Sửa lỗi V-SAT giữa hai đợt thi (13/20)
 
+Bản đầy đủ và mới hơn: [V_SAT.md](V_SAT.md).
+
 - **Pain:** câu đúng/sai dễ mất điểm. Đúng 3 trong 4 ý chỉ được 3 trên 6 điểm [46], và dạng này chiếm 9 trong 25 câu của đề Toán, Lí, Hoá [50], tức 54 trên 150 điểm. Muốn gỡ thì phải thi lại, đa số môn 170 nghìn mỗi lượt, không hoàn tiền [48]. Thi THPT cũng chấm kiểu này, và một học sinh THPT ở TP.HCM nói: "Các bạn đều rất sợ phần đúng/sai" [69]. Chưa hỏi thí sinh V-SAT nào.
 - **Vì sao lúc này:**
   - Năm 2026 có 344.203 lượt bài thi, tăng 142% [45]. Toán 92.173, Hoá 49.098, Lí 42.964, Sinh 24.678 lượt, cộng lại khoảng 61% [46].
