@@ -1,14 +1,31 @@
 # MVP giáo dục có AI
 
-Cập nhật 23/12/2026. Viết tiếp [PAIN_POINTS.md](PAIN_POINTS.md), gộp ba việc: đọc kết quả sleepytoken, quét các ngành khác, rồi đào sâu mảng giáo dục có AI. **Chưa phỏng vấn ai.** Điểm số và giá thử là nhận định, chưa kiểm chứng với khách. "Chưa thấy đối thủ" nghĩa là chưa thấy qua vài lượt tìm kiếm, không phải chắc chắn không có. Dấu \* là chỉ đọc tóm tắt kết quả tìm kiếm, chưa mở được trang gốc.
+Cập nhật 23/12/2026. Viết tiếp [PAIN_POINTS.md](PAIN_POINTS.md), gộp bốn việc: đọc kết quả sleepytoken, quét các ngành khác, đào sâu mảng giáo dục có AI, rồi tìm ngách ôn thi mà cá nhân tự trả tiền. **Chưa phỏng vấn ai.** Điểm số và giá thử là nhận định, chưa kiểm chứng với khách. "Chưa thấy đối thủ" nghĩa là chưa thấy qua vài lượt tìm kiếm, không phải chắc chắn không có. Dấu \* là chỉ đọc tóm tắt kết quả tìm kiếm, chưa mở được trang gốc.
 
 ## Kết luận
 
-- **Nên theo trước: "Thực tập thật" (14/20).** Nhật ký thực tập cho trường nghề: doanh nghiệp xác nhận qua link, AI soạn câu hỏi để giảng viên hỏi miệng. Chưa thấy sản phẩm bán sẵn nào làm việc này. Từ 10/11/2026, quy định mới yêu cầu doanh nghiệp phối hợp đánh giá người học qua nhật ký điện tử hoặc nền tảng số dùng chung [1].
-- **Trong mảng dạy học, ôn tập: "Trả bài bằng giọng nói" (13/20).** Web cho giáo viên dạy thêm Toán, Văn lớp 8-9. AI đặt câu hỏi từ bài vừa dạy, học sinh nói câu trả lời, giáo viên biết em nào hiểu thật. Chỗ hở hẹp, vì VieQuizz đã có gần hết các phần khác.
-- **Hai tuần tới:** gọi trường nghề trước 9/1/2027, song song hỏi 5 giáo viên dạy thêm. Chưa code cái nào cho tới khi qua phần "Cách thử".
+- **Nên thử trước: luyện thi V-SAT theo khối (14/20).** V-SAT là kỳ thi vào đại học làm trên máy tính, thi riêng từng môn. Web giúp học sinh sửa lỗi giữa hai đợt thi: làm Toán trước, rồi Hoá, nhắm học sinh miền Tây. Học sinh hoặc phụ huynh tự trả tiền, và khoảng 4 tuần là biết có bán được không.
+- **Để sau: "Thực tập thật" (14/20).** Nhật ký thực tập cho trường nghề: doanh nghiệp xác nhận qua link, AI soạn câu hỏi để giảng viên hỏi miệng. Ý này có quy định mới từ 10/11/2026 [1] và ít đối thủ hơn, nhưng người trả tiền là trường nên khó bán.
+- **Nếu muốn bán cho giáo viên: "Trả bài bằng giọng nói" (13/20).** Web cho giáo viên dạy thêm Toán, Văn lớp 8-9. AI đặt câu hỏi từ bài vừa dạy, học sinh nói câu trả lời, giáo viên biết em nào hiểu thật. Chỗ hở hẹp, vì VieQuizz đã có gần hết các phần khác.
+- **Ngoài giáo dục:** Chốt phát sinh thầu nhà (17) và Báo cáo kiểm tra xe cho gara (16) vẫn cao điểm hơn, lại có khách dùng quanh năm. Nếu không quen thầy cô Toán nào, hoặc không gặp được học sinh miền Tây, thì nên làm thầu nhà trước.
+- **Bốn tuần tới:** hỏi 15 bạn vừa thi đợt 1 ở Cần Thơ (25-27/12/2026), rồi tự tay kèm 10 bạn trước đợt 2 (15-17/1/2027). Chưa code gì cho tới khi qua phần "Cách thử".
 - **Nên tránh:** app giải bài, app ôn đủ môn, ngân hàng đề, app quản lý lớp học thêm. Các mảng này đã đông.
-- **Lõi dùng chung cho hai MVP:** người học đưa bằng chứng, AI hỏi ngược, con người xác nhận, hệ thống lưu lịch sử. Làm một cái thì dùng lại được cho cái kia.
+- **Lõi dùng chung cho cả ba ý giáo dục:** người học đưa bằng chứng, AI hỏi ngược, con người xác nhận, hệ thống lưu lịch sử. Làm một cái thì dùng lại được cho hai cái kia.
+
+## Cách chấm điểm
+
+Mỗi cột từ 1 đến 5, càng cao càng tốt, tổng tối đa 20.
+
+| Cột | 1 điểm | 3 điểm | 5 điểm |
+|---|---|---|---|
+| Đau | Hơi phiền, kệ cũng được | Phiền thường xuyên nhưng vẫn xoay được | Mất tiền, vướng luật hoặc cãi nhau to |
+| Chịu trả tiền | Chỉ dùng khi miễn phí | Có thể trả một khoản nhỏ | Đang tốn tiền cho việc này, sẵn sàng trả |
+| Tiếp cận | Phải quen biết mới gặp được khách | Phải gọi điện, hẹn trước | Đến tận nơi là gặp được, như gara |
+| Ít đối thủ | Đã chật kín, như app giải bài | Có vài bên, còn chỗ hở | Chưa thấy ai làm |
+
+- 2 và 4 là mức ở giữa. Chênh 1-2 điểm coi như ngang nhau.
+- Xem từng cột trước khi xem tổng. Cột "Chịu trả tiền" chỉ được 1 thì tổng cao cũng khó sống.
+- Bảng này viết sau khi chấm PAIN_POINTS.md, nên điểm bên đó có thể chưa khớp hẳn.
 
 ## Pain point mảng giáo dục
 
@@ -39,7 +56,7 @@ Số liệu thêm:
 
 ## Các mix có AI
 
-Bốn số là Đau / Chịu trả tiền / Tiếp cận / Ít đối thủ, thang 1-5 như PAIN_POINTS.md.
+Bốn số là Đau / Chịu trả tiền / Tiếp cận / Ít đối thủ, theo mục "Cách chấm điểm".
 
 | # | Ý tưởng | AI làm gì | Ai trả | Điểm | Tổng | Vướng ở đâu |
 |---|---|---|---|---|---|---|
@@ -52,10 +69,62 @@ Bốn số là Đau / Chịu trả tiền / Tiếp cận / Ít đối thủ, tha
 | 7 | Môn văn hoá cho học sinh trường nghề | Đổi ví dụ theo nghề | Trường nghề | 3/2/2/4 | **11** | Nội dung nặng, bán chậm |
 | 8 | Bộ tiết dạy AI cho trường phổ thông | Soạn học liệu | Trường | 3/3/2/3 | **11** | Trường mua chậm |
 
-"Trả bài bằng giọng nói" lúc đầu được 14 điểm. Sau khi xem kỹ VieQuizz, điểm "ít đối thủ" hạ từ 3 xuống 2. Chênh nhau 1 điểm không nói lên nhiều. Lý do chính để theo "Thực tập thật" trước là có quy định mới và hạn 9/1/2027, còn "Trả bài" phải cạnh tranh với VieQuizz đang có gói miễn phí.
+"Trả bài bằng giọng nói" lúc đầu được 14 điểm. Sau khi xem kỹ VieQuizz, điểm "ít đối thủ" hạ từ 3 xuống 2. Lúc đầu "Thực tập thật" được xếp trước vì có quy định mới và hạn 9/1/2027. Nay để sau, vì người trả tiền là trường. Các ngách ôn thi được chấm riêng ngay dưới đây.
+
+## Ngách ôn thi, cá nhân tự trả tiền
+
+Khách ở đây là học sinh hoặc phụ huynh, tự quyết và tự trả. Bốn số chấm như bảng trên.
+
+| Ngách | Điểm | Tổng | Vì sao |
+|---|---|---|---|
+| V-SAT theo khối | 4/3/5/2 | **14** | Cần Thơ có 8 đợt một năm, trả tiền từng môn, bắt đầu chỉ cần giáo viên một môn |
+| Thi lại V-ACT (đánh giá năng lực TP.HCM) đợt 2 | 4/4/4/2 | **14** | Năm 2026 có 109.799 em thi cả hai đợt, điểm trung bình chỉ tăng từ 696,3 lên 713,7 [63]. Năm 2027 có kết quả đợt 1 ngày 10/4, thi lại ngày 23/5, nên mỗi năm chỉ bán được khoảng 6 tuần. Đề có cả tiếng Việt, tiếng Anh |
+| Môn Lí cho khối A, A1 (thi THPT) | 4/4/3/2 | **13** | 42,69% bài dưới 5 điểm; bài từ 8 điểm còn 7,86%, năm trước là 25,64% [64]. Nhưng khoá có sẵn rất nhiều |
+| Khối B (thi THPT) | 4/3/3/3 | **13** | Chỉ khoảng 47.200 em [65]; số đăng ký thi Sinh giảm từ 72.669 xuống 70.303 [66]. Phải soạn đủ ba môn |
+| Đánh giá năng lực Hà Nội (HSA) | 4/4/3/1 | **12** | Đông nhất: có web cho làm đề đầy đủ miễn phí [67], có khoá 4 triệu [68] |
+
+- V-SAT và V-ACT bằng điểm. Thử V-SAT trước vì có 8 đợt một năm để thử và sửa, V-ACT chỉ có 2.
+- Điểm "ít đối thủ" của V-SAT lúc đầu là 3, hạ xuống 2 sau khi thấy Tuyensinh247 cũng có [59].
+- Chưa chấm khối A2 (không tìm thấy số liệu) và khối C (lệch khỏi môn tự nhiên).
+
+## Luyện thi V-SAT theo khối (14/20)
+
+- **Pain:** câu đúng/sai dễ mất điểm. Đúng 3 trong 4 ý chỉ được 3 trên 6 điểm [46], và dạng này chiếm 9 trong 25 câu của đề Toán, Lí, Hoá [50]. Muốn gỡ thì phải thi lại, đa số môn 170 nghìn mỗi lượt, không hoàn tiền [48]. Pain này suy ra từ cách chấm và lệ phí, chưa nghe từ thí sinh nào.
+- **Vì sao lúc này:**
+  - Năm 2026 có 344.203 lượt bài thi, tăng 142% [45]. Toán 92.173, Hoá 49.098, Lí 42.964, Sinh 24.678 lượt, cộng lại khoảng 61% [46].
+  - ĐH Cần Thơ có hơn 230.000 lượt môn thi, khoảng hai phần ba cả nước. Số lượt thí sinh ở đây tăng từ hơn 28.000 lên hơn 95.000 sau một năm [47].
+  - Năm 2027 Cần Thơ mở 8 đợt [48], Trà Vinh tăng từ 3 lên 7 đợt [49].
+  - Thí sinh được thi nhiều lần và biết điểm ngay khi thi xong, trừ bài luận môn Văn [45].
+  - Khối B có thêm đường vào ngành Y: năm 2026 ĐH Y Dược Cần Thơ nhận điểm V-SAT [51].
+- **Giải pháp:**
+  1. Học sinh làm một đề 25 câu có bấm giờ.
+  2. Web chỉ ra 3 dạng câu mất nhiều điểm nhất.
+  3. AI hỏi "vì sao em chọn ý này?" để biết em hổng kiến thức, nhầm công thức hay đọc sai đề.
+  4. AI ra câu cùng dạng với số khác. Phần mềm tính lại đáp án, giáo viên duyệt rồi mới cho làm.
+  5. Trước đợt thi sau, học sinh làm lại một đề để so điểm.
+- **Góc khác biệt:** chỗ khác chủ yếu bán đề hoặc khoá học. Ở đây bán việc sửa lỗi giữa hai đợt, và đo được bằng điểm lần thi sau.
+- **Chưa làm ở bản đầu:** app di động, video bài giảng, đủ 8 môn, kho đề lớn.
+- **Môn đầu tiên:** Toán, vì khối tự nhiên nào cũng cần. Sau đó là Hoá để phủ phần lớn khối A và B. Nếu quen thầy cô Lí hoặc Hoá hơn thì bắt đầu môn đó.
+- **Ai trả:** học sinh hoặc phụ huynh.
+- **Giá thử:** 99 nghìn một môn mỗi đợt, rẻ hơn một lượt thi. Nếu bán được cho 1% số lượt thi bốn môn tự nhiên (208.913 lượt) thì được khoảng 207 triệu/năm, tức là vẫn nhỏ.
+- **Đối thủ:** ít nhất 8 nơi.
+  - Thi Trên Máy Tính bán đề 15 nghìn/lượt [55], có đề do AI tạo và giáo viên duyệt [56].
+  - hocthongminh.com bán khoá 499 nghìn/môn, có tự phân tích câu sai [57].
+  - toanlyhoa.vn bán khoá 2,5 triệu cho 5 môn [58].
+  - Tuyensinh247 cho thi thử miễn phí [59].
+  - Còn có hocaz.vn [60], SCA Edu [50], Trung tâm Thành Công ở Cần Thơ [61] và luyendevsat.vn [62].
+  - Chưa thấy HOCMAI bán khoá V-SAT, nhưng mới qua một lượt tìm.
+- **Ràng buộc:**
+  - AI cung cấp nội dung tự học mà dùng nguồn dữ liệu không kiểm soát, ở quy mô lớn, bị xếp vào nhóm rủi ro cao [36]. Nên chỉ dùng kho câu hỏi đã duyệt.
+  - Chỉ bám đề minh hoạ công khai. Đừng nhờ thí sinh chép lại đề, vì các trường dùng chung ngân hàng câu hỏi [46]. Không quảng cáo "đề thật" hay cam kết điểm.
+- **Có thể chết vì:**
+  - Từ 2028 mỗi chương trình đào tạo chỉ còn tối đa 2 phương thức tuyển sinh [52], nên trường có thể bỏ V-SAT. ĐH Sư phạm Thái Nguyên đã bỏ cho 2027 [53]; phương án 2027 của HUTECH và UEF chỉ nhắc V-ACT [54]. Bù lại, phần lớn câu hỏi dùng lại được cho thi THPT, vì cùng chương trình và cùng cách chấm đúng/sai [46].
+  - Học sinh thấy đề miễn phí là đủ. Người phụ trách kỳ thi cũng nói thí sinh không cần học khoá luyện riêng [45].
+  - Học sinh thi xong là đi, mỗi năm phải tìm khách mới.
 
 ## Thực tập thật (14/20)
 
+- **Để sau vì:** người trả tiền là trường, không phải cá nhân, nên khó bán.
 - **Pain:** trường khó biết sinh viên có đi thực tập thật không. Có trang rao dịch vụ xin dấu xác nhận thực tập [22], có trang nhắm cả sinh viên không muốn đi thực tập [23]. Báo chí đã nêu chuyện mua báo cáo thực tập từ 2015 [24].
 - **Vì sao lúc này:** Thông tư 79/2026 có hiệu lực từ 10/11/2026 [1].
   - Điều 17: điểm thực tập tốt nghiệp căn cứ vào mức hoàn thành nhiệm vụ, sản phẩm hoặc nhật ký, nhận xét của doanh nghiệp và báo cáo của người học.
@@ -100,7 +169,14 @@ Bốn số là Đau / Chịu trả tiền / Tiếp cận / Ít đối thủ, tha
 
 ## Cách thử, không cần code
 
-**Thực tập thật**
+**Luyện thi V-SAT**
+
+1. Ngày 25-27/12/2026, đợt 1 ở Cần Thơ: hỏi 15 bạn vừa thi. "Bạn sẽ thi lại môn nào? Mất điểm ở dạng câu nào? Đang trả tiền cho web hay lớp nào?" Không ở gần thì tìm trong các nhóm V-SAT trên mạng.
+2. Trước đợt 2 (15-17/1/2027, hạn đăng ký 5/1 [48]): tự tay kèm 10 bạn một môn, thu 99 nghìn trước. Dùng Google Form, AI soạn câu, một thầy cô duyệt.
+3. Sau đợt 2: so điểm hai lần thi của từng bạn.
+4. **Làm web** nếu ít nhất 5/10 bạn trả tiền và đa số tăng điểm. **Bỏ** nếu dưới 3 bạn trả. Ở khoảng giữa thì thử lại ở đợt 3 (26-28/2/2027).
+
+**Thực tập thật (để sau)**
 
 1. Gọi 10 trường nghề tư, gặp phòng đào tạo hoặc trưởng khoa. Muốn tận dụng hạn sửa quy chế thì gọi trước 9/1/2027.
 2. Hỏi: "Đợt thực tập vừa rồi, thầy cô kiểm tra xác nhận của doanh nghiệp thế nào? Có ca nào giả không?" Hỏi thêm: "Nhật ký thực tập đang lưu ở đâu, phần mềm đào tạo hiện tại có phần này không?"
@@ -150,7 +226,11 @@ Các ngành dưới đây chỉ đọc tóm tắt kết quả tìm kiếm, nên 
 
 ## Chưa kiểm
 
-- Giáo viên hay trường có chịu trả tiền không. Đây là rủi ro lớn nhất.
+- Học sinh, giáo viên hay trường có chịu trả tiền không. Đây là rủi ro lớn nhất.
+- Bao nhiêu người thực sự thi lại V-SAT. Con số hơn 95.000 của Cần Thơ là lượt, không phải số người.
+- Thí sinh V-SAT có than đúng chỗ câu đúng/sai không.
+- Còn bao nhiêu trường nhận V-SAT năm 2027. Nhiều trường chưa công bố phương án.
+- Các web luyện V-SAT mới đọc trang giới thiệu, chưa dùng thử, chưa biết nơi nào bán chạy.
 - Độ chính xác khi nhận giọng trẻ em và giọng vùng miền.
 - Micro có chạy khi mở link web trong Zalo không. Zalo Mini App thì có hỗ trợ micro [44].
 - Nghiên cứu 26.000 học sinh mới đọc qua báo Tuổi Trẻ, chưa đọc bài gốc.
@@ -203,3 +283,27 @@ Các ngành dưới đây chỉ đọc tóm tắt kết quả tìm kiếm, nên 
 42. VietNamNet, AMES English đóng cửa: https://vietnamnet.vn/en/ames-english-center-closures-leave-parents-worried-over-prepaid-tuition-2582887.html
 43. VnExpress, California Fitness đóng cửa: https://e.vnexpress.net/news/life/trend/california-fitness-closures-leave-members-fearing-loss-of-prepaid-fees-5139653.html
 44. Zalo Mini App, API camera và micro: https://mini.zalo.me/documents/api/createCameraContext/
+45. Tuổi Trẻ, V-SAT 2026 và điểm mới 2027: https://tuoitre.vn/ky-thi-v-sat-2026-thu-hut-hon-344000-luot-thi-nam-2027-co-gi-moi-100261205113549322.htm
+46. HOCMAI, V-SAT theo môn, cách chấm và ngân hàng câu hỏi: https://huongnghiep.hocmai.vn/bai-thi-v-sat-2027-8-mon-doc-lap-4-dang-cau-hoi-va-cac-diem-moi-du-kien
+47. ĐH Cần Thơ, tổng kết V-SAT 2026: https://m.ctu.edu.vn/tin-tuc-su-kien/ky-thi-v-sat-2026-tai-dai-hoc-can-tho-07-dot-thi-tren-95-000-thi-sinh-dang-ky-hon-230-000-luot-mon-thi-cung-nhieu-dau-an.html
+48. ĐH Cần Thơ, lịch và lệ phí V-SAT 2027: https://vsat.ctu.edu.vn/blogs/lich-to-chuc-ky-thi-v-sat-nam-2027
+49. Công dân và Khuyến học, V-SAT 2027 ở ĐH Trà Vinh: https://congdankhuyenhoc.vn/dai-hoc-tra-vinh-to-chuc-7-dot-thi-v-sat-nam-2027-179261216101317955.htm
+50. SCA Edu, cơ cấu đề V-SAT theo đề minh hoạ: https://hsca.edu.vn/tin-tuc/cap-nhat-bo-de-thi-v-sat-danh-gia-dau-vao-dai-hoc-tren-may-tinh
+51. VnExpress, phương thức tuyển sinh 2026 của ĐH Y Dược Cần Thơ: https://vnexpress.net/dai-hoc-y-duoc-can-tho-xet-loat-to-hop-moi-lan-dau-dung-c00-d01-5043713.html
+52. LuatVietnam, Thông tư 95/2026 giới hạn phương thức tuyển sinh: https://luatvietnam.vn/tin-van-ban-moi/thong-tu-95-bgddt-moi-chuong-trinh-dao-tao-chi-con-toi-da-2-phuong-thuc-tuyen-sinh-tu-nam-2028-186-115700-article.html
+53. Công Luận, ĐH Sư phạm Thái Nguyên bỏ V-SAT: https://congluan.vn/truong-su-pham-dau-tien-chot-phuong-an-tuyen-sinh-nam-2027-loai-v-sat-khoi-cuoc-choi-post370969.html
+54. Vietnam.vn, phương án 2027 của các trường phía Nam: https://www.vietnam.vn/8-truong-dai-hoc-phia-nam-cong-bo-phuong-an-tuyen-sinh-2027
+55. Thi Trên Máy Tính, đề V-SAT Toán trả phí: https://thitrenmaytinh.edu.vn/kho-de-thi/vsat-2027-toan-de-so-1
+56. Thi Trên Máy Tính, đề do AI tạo: https://thitrenmaytinh.edu.vn/de-luyen-them/vsat-2027-toan-luyen-them-de-so-1
+57. hocthongminh.com, khoá V-SAT: https://hocthongminh.com/luyen-thi-vsat
+58. toanlyhoa.vn, khoá V-SAT: https://toanlyhoa.vn/khoa-hoc-dgnl-vsat/
+59. Tuyensinh247, thi thử V-SAT miễn phí: https://on.tuyensinh247.com/thi-thu/ky-thi-dgnl-vsat.html
+60. hocaz.vn, luyện V-SAT: https://hocaz.vn/luyen-thi-vsat
+61. Trung tâm Thành Công, khoá V-SAT ở Cần Thơ: https://thanhcongedu.vn/khoa-hoc
+62. luyendevsat.vn: https://luyendevsat.vn/
+63. SVVN Tiền Phong, V-ACT 2026 và lịch 2027: https://svvn.tienphong.vn/ky-thi-danh-gia-nang-luc-dhqg-tp-hcm-nam-2027-co-gi-moi-post1898171.tpo
+64. Đại biểu Nhân dân, phổ điểm thi THPT 2026: https://daibieunhandan.vn/pho-diem-thi-tot-nghiep-thpt-2026-khong-con-mua-diem-10-nhieu-diem-duoi-trung-binh-10422151.html
+65. VnExpress, phổ điểm theo khối 2026: https://vnexpress.net/pho-diem-thi-tat-ca-cac-to-hop-xet-tuyen-dai-hoc-2026-chi-tiet-5091150.html
+66. Báo Chính phủ, số đăng ký thi THPT 2026 theo môn: https://baochinhphu.vn/thi-tot-nghiep-thpt-2026-xu-huong-tang-giam-so-thi-sinh-o-cac-mon-thi-102260506180458986.htm
+67. TiniQuiz, đề HSA miễn phí: https://tiniquiz.cloud/hsa-2027
+68. Empire, khoá HSA: https://empire.edu.vn/
