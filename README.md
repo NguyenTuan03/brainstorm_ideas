@@ -3,6 +3,7 @@
 Ý tưởng sản phẩm xuất phát từ pain point thật, kèm research.
 
 - `PAIN_POINTS.md`: 8 ý tưởng ban đầu, chấm điểm và nguồn
+- `MVP_GIAO_DUC.md`: MVP giáo dục có AI, cách thử và các ngành đã quét
 - `IDEAS.md`: task giao cho sleepytoken
 - `research/2026-12-23/`: kết quả research, đọc `REPORT.md` trong từng folder
 
