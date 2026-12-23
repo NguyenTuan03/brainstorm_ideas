@@ -1,0 +1,13 @@
+# Chỉ đọc ý tưởng trong folder này, dùng Claude Code và Codex, tối đa 5 task mỗi đêm.
+out = "~/sleepytoken"
+max_tasks = 5
+first_pick = 3
+run_minutes = 60
+picker = "claude"
+
+[sources]
+only = ["markdown"]   # không đọc session, repo, GitHub, Apple Notes
+markdown = ["/Applications/Tuan/brainstorm_ideas"]
+
+[agents.codex]
+reserve_percent = 20   # chừa 20% quota Codex cho buổi sáng

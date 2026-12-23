@@ -1,0 +1,9 @@
+# brainstorm_ideas
+
+Ý tưởng sản phẩm xuất phát từ pain point thật, kèm research.
+
+- `PAIN_POINTS.md`: 8 ý tưởng ban đầu, chấm điểm và nguồn
+- `IDEAS.md`: task giao cho sleepytoken
+- `research/2026-12-23/`: kết quả research, đọc `REPORT.md` trong từng folder
+
+Chạy research qua đêm: `npm install`, rồi `bash chay-den-7h.command` (macOS Apple Silicon).
