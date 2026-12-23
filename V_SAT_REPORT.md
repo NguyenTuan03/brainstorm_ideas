@@ -1,6 +1,6 @@
 # V-SAT: chi phí thật và phán quyết chung
 
-Lập đêm 24/12/2026. Claude tính và đo, Codex phân tích riêng rồi kiểm chéo. Bản này còn chờ Codex đọc lại lần cuối.
+Lập đêm 24/12/2026. Claude tính và đo. Codex phân tích riêng, rồi đọc báo cáo này ba lượt, tính lại các con số chính và phản biện. Chỗ nào Codex nói đúng thì đã sửa.
 
 Sản phẩm được xét: gói tự ôn Toán V-SAT 7 ngày giá 99.000đ. Kho câu hỏi có sẵn đáp án, hệ thống tự chấm, mỗi ngày 3 câu đúng chỗ yếu, cuối tuần làm bài mới và nhận báo cáo. Không còn giáo viên duyệt từng ngày như trong [V_SAT_KHA_THI.md](V_SAT_KHA_THI.md), nên các con số ở đây thay cho phần chi phí của file đó.
 
@@ -16,52 +16,90 @@ Mỗi con số thuộc một trong ba loại. **Đo** là chạy thử thật tr
 | Mỗi đơn 99.000đ còn lại bao nhiêu? | Khoảng 93.000đ tiền mặt nếu khách đến từ nhóm, 63.000đ nếu trả hoa hồng 30%, 11.000đ nếu chạy quảng cáo |
 | Mỗi đơn tốn bao nhiêu công? | Ước tính 70 phút khi làm tay, 35 phút khi có web. Hơn một nửa là công tìm khách |
 | Bán bao nhiêu thì hoà? | 24 đơn là lấy lại tiền mặt khi làm tay, 38 đơn khi có web |
-| Cả mùa được bao nhiêu? | 100 đơn thì còn khoảng 7,1 triệu đồng cho 162 giờ làm, tức 44.000đ một giờ |
+| Cả mùa được bao nhiêu? | 100 đơn thì còn khoảng 7,1 triệu đồng cho 162 giờ làm, tức 44.000đ một giờ. Giáo viên duyệt câu hỏi lấy giá cao thì chỉ còn 2,9 triệu |
 | Chỗ khó nhất là gì? | Kéo người tới. 100 đơn cần khoảng 1.000 người làm xong bài miễn phí |
-| Thử rồi dừng thì mất bao nhiêu? | 0đ nếu dừng sau phỏng vấn. Khoảng 0,7 triệu đồng nếu không ai mua. Khoảng 1,7 triệu và 40 giờ nếu chạy hết lượt thử tới 17/1 |
+| Thử rồi dừng thì mất bao nhiêu? | 0đ nếu dừng sau phỏng vấn. Khoảng 0,7 triệu đồng nếu không ai mua. Khoảng 1,7 triệu và 46 giờ nếu chạy hết lượt thử 50 người. Có 5 người mua thì thu lại khoảng 0,5 triệu |
 
 ## Phán quyết
 
+### Chung
+
+**Phỏng vấn ngay, chưa tốn đồng nào. Phỏng vấn đạt thì bán thử bằng tay, giữ giá 99.000đ và gói 7 ngày. Chưa làm web, chưa mở Railway. Không coi V-SAT là thu nhập chính.**
+
+- **Máy chủ và AI không phải chỗ khó.** Railway khoảng 131.000 tới 154.000đ một tháng, AI dưới 600đ một khách với model rẻ.
+- **Chỗ khó là kéo người tới.** 100 đơn cần khoảng 1.000 người làm xong bài miễn phí và 162 giờ làm. Nếu tìm khách tốn gấp đôi công thì mỗi giờ chỉ còn khoảng 33.000đ, và làm web cũng không cứu được.
+- **Chưa đủ làm thu nhập chính.** Bán được 460 đơn và có web thì cả mùa còn khoảng 39 triệu, chia cho 12 tháng là 3,3 triệu một tháng. Mức đó cần 4.600 người làm xong bài miễn phí.
+- **Cứ 50 người làm xong bài miễn phí thì xét một lần:** 0 tới 2 người mua thì dừng, 3 tới 4 người thì thử thêm, từ 5 người thì làm tay tiếp.
+- **Chỉ làm web khi đủ bốn điều:** cộng hai lượt có từ 10 trên 100 người mua, ít nhất 70% người mua học đủ 5 ngày và giảm lỗi, số giờ làm đã đo thật, và số đơn dự kiến còn lại đủ bù công dựng, bảo trì và vận hành web. Theo các giả định ở đây thì mốc đó khoảng 150 đơn, và phải tính lại bằng số giờ thật.
+
+Hai bên qua ba lượt trao đổi mới chốt được bản này. Codex trả lời ở lượt cuối, chép nguyên văn:
+
+> Đồng ý với báo cáo và hướng phỏng vấn, bán thử bằng tay với giá 99.000đ cho gói 7 ngày, chỉ đầu tư web khi số liệu thực tế chứng minh hiệu quả kinh tế và chưa coi V-SAT là nguồn thu nhập chính.
+
+Chỗ còn khác nhau là mức khác biệt so với đối thủ: Claude chấm 2/10, Codex chấm 3/10.
+
 ### Claude
 
-**Phỏng vấn: nên, và chưa tốn đồng nào. Bán thử bằng tay: chỉ khi phỏng vấn đạt. Làm web và mở Railway: chưa. Trông vào riêng V-SAT làm thu nhập chính: không.**
-
-- Máy chủ và AI rẻ tới mức không còn là lý do để làm hay dừng.
-- Tiền mặt dễ hoà, công mới đắt. 100 đơn cần khoảng 1.000 người làm xong bài miễn phí và 162 giờ làm, để còn khoảng 7,1 triệu đồng.
-- Điểm khác biệt rất hẹp, Claude chấm 2/10. Dora bán 30 ngày cũng 99.000đ, có sổ lỗi và bài cùng dạng, lại cho dùng thử đủ tính năng 7 ngày miễn phí. Chỗ còn lại là đúng dạng đề và đúng lịch V-SAT, gọi đúng tên một kiểu lỗi, rồi đo lại bằng câu mới.
-- Có người ôn V-SAT thật, nhưng ít người trả tiền. Đề Toán miễn phí đông nhất của Thi Trên Máy Tính có 17.021 lượt làm, năm đề có giá cộng lại 1.839 lượt.
+- Điểm khác biệt rất hẹp. Dora bán 30 ngày cũng 99.000đ, có sổ lỗi và bài cùng dạng, lại cho dùng thử đủ tính năng 7 ngày miễn phí. Chỗ còn lại là đúng dạng đề và đúng lịch V-SAT, gọi đúng tên một kiểu lỗi, rồi đo lại bằng câu mới.
+- Có người ôn V-SAT thật, nhưng bán thì khó. Đề Toán miễn phí đông nhất của Thi Trên Máy Tính có 17.021 lượt làm, năm đề có giá cộng lại 1.839 lượt.
 - Có sản phẩm tốt chưa chắc có người dùng. Mathstudy miễn phí, gần giống ý tưởng này, mới có khoảng 90 lượt làm công khai trên 89 đề.
 - Vẫn đáng hỏi và đáng thử vì rẻ và nhanh: tám đợt thi một năm, mất khoảng 0,7 triệu đồng nếu không ai mua, và kho câu đúng/sai dùng lại được cho kỳ thi tốt nghiệp.
 - Nói thẳng: nhiều khả năng sẽ dừng ngay ở bước phỏng vấn hoặc lượt thử đầu. Đây là phán đoán của Claude, không phải số đo.
 
-Chỉ làm web khi hai đợt liền đều đạt đủ ba điều:
-
-1. Trong 50 người làm xong bài miễn phí, từ 5 người trả 99.000đ.
-2. Ít nhất 70% người mua học đủ 5 ngày và giảm lỗi.
-3. Số người kéo được đủ để bán thêm khoảng 110 đơn trong phần còn lại của mùa. Ít hơn thì làm tay vẫn lợi hơn.
-
 ### Codex
 
-_Chưa có phán quyết chính thức. Đây là nhận định sơ bộ Codex viết lúc 00:39, trước khi đọc báo cáo này, chép nguyên văn:_
+_Viết ở lượt đọc đầu tiên, trước khi báo cáo được sửa. Codex chạy riêng và chỉ có quyền đọc. Chép nguyên văn:_
 
-> Go cho discovery và paid pilot thủ công, no-go cho đầu tư web lớn ngay. Triển khai tự động hóa nhỏ khi đã có 2 cohort thanh toán và hoàn thành/giảm lỗi, nguồn đề đủ quyền và QA. API/host không phải blocker ở quy mô thử, content quality, phân loại lỗi có bằng chứng, willingness-to-pay, CAC/giờ hỗ trợ và seasonality mới là bottleneck; mức 99k có lãi ở base nếu bán đủ, chưa chứng minh bền vững. Theo hướng Toán THPT dùng chung kỹ năng khi có dữ liệu và đối thủ THPT riêng, không tự động suy rộng 92k lượt V-SAT. Đối chiếu với Claude rồi chốt một kết quả chung hoặc ghi khác biệt.
+> **Nên phỏng vấn và bán thử bằng tay. Chưa nên làm web, mở Railway hoặc coi V-SAT là thu nhập chính.**
+>
+> Tôi sẽ giữ giá 99.000đ và giới hạn gói bảy ngày để kiểm tra xem học sinh có thực sự chịu trả tiền hay không.
+>
+> Nếu hai đợt thử đều có ít nhất 5/50 người mua, phần lớn khách hoàn thành và giảm lỗi, hãy tính lại chi phí bằng số giờ làm thật. Chỉ làm web khi số đơn dự kiến còn lại đủ bù công xây dựng và vận hành.
+>
+> Tôi khác Claude ở ba điểm.
+>
+> - Chấm khác biệt 3/10 thay vì 2/10.
+> - Ngưỡng 5/50 chỉ đủ để tiếp tục thử.
+> - Chưa nên kéo dài gói đến kỳ thi kế tiếp.
+>
+> Nếu tỷ lệ mua thấp, việc tìm khách mất quá nhiều giờ hoặc học sinh không giảm lỗi, nên dừng gói hiện tại.
+>
+> Đây là một cơ hội thử kinh doanh với số vốn nhỏ. Khả năng kiếm thu nhập ổn định vẫn chưa được chứng minh.
+
+Hai điểm sau trong ba điểm khác nhau này, Claude đã đồng ý và sửa vào báo cáo.
+
+### Codex phản biện, đã sửa gì
+
+Codex tính lại hơn 20 con số tiền và bảng xác suất từ cùng đầu vào, tất cả đều khớp. Nhưng đầu vào có chỗ thiếu, và các giả định thì vẫn chưa ai kiểm. Các chỗ đã sửa theo phản biện:
+
+- Ngưỡng 5 trên 50 chỉ để làm tay tiếp. Muốn làm web thì phải cộng hai lượt, từ 10 trên 100.
+- Người mua cho đợt 2 phải có trước hết ngày 5/1, kho luyện duyệt xong tối 7/1. Trễ thì hoàn tiền, hoặc dồn sang đợt 3 nếu khách đồng ý.
+- Lượt thử đầu chỉ làm 2 kiểu lỗi, vì kho 60 câu không đủ cho 3 kiểu.
+- Mọi con số có web đều tính thêm 26 giờ sửa lỗi và sao lưu.
+- Giữ gói 7 ngày. Kéo dài tới ngày thi cần khoảng 207 câu, không phải 93 như bản trước.
+- Thêm trường hợp giáo viên duyệt lấy giá cao, và trường hợp tìm khách hoặc giao bài tốn gấp đôi công.
+- Đơn từ quảng cáo và hoa hồng vẫn phải tính công xem bài miễn phí. Hoa hồng còn 29.000đ một giờ, bản trước ghi 33.000đ.
+- Mã học sinh mà bạn còn ghép được với tên thì vẫn là dữ liệu cá nhân. Đổi tên gọi cũng không quyết định được gói này có thuộc dạy thêm hay không, phải hỏi trước khi bán.
+- Thêm cách đếm giảm lỗi, điều kiện hoàn tiền, và lời nhắc rằng phép thử AI chạy trên học sinh giả lập nên có thể lạc quan.
+- Bỏ cách đọc lượt làm đề như tỷ lệ mua.
 
 ## Codex đã nói gì, kiểm lại ra sao
 
-| Codex nói | Kiểm lại | Kết quả |
-|---|---|---|
-| AI tốn 5.000đ một khách | Đo: 359 tới 589đ với Haiku 5.5, 4.400đ với Sonnet 5.6 | Cao khoảng 10 lần so với model rẻ |
-| Bước tìm lỗi lặp cần AI | Đo trên 12 học sinh giả lập: đếm mã lỗi thì báo 13 lỗi, đúng 12. AI báo 15, đúng 13 | Không cần AI nếu mỗi ý trong câu hỏi đã gắn sẵn mã lỗi |
-| Hạ tầng 4.000đ một khách | Railway thu theo tháng. Có 10 khách thì 13.000 tới 15.000đ mỗi người, có 100 khách thì 1.300 tới 1.500đ | Sai cách tính, đây là chi phí cố định |
-| Tìm khách 25.000đ | Không có nguồn. Tự đăng nhóm thì gần như 0đ tiền mặt nhưng khoảng 40 phút công. Quảng cáo bấm về bài miễn phí thì khoảng 82.500đ | Chưa có căn cứ, và phải tách tiền khỏi công |
-| Còn 65.000đ mỗi đơn | Giữ 25.000đ tìm khách và sửa các khoản khác thì ra 68.550đ. Số thật tuỳ kênh: từ 10.630 tới 93.130đ | Gần đúng nhờ các sai số bù nhau, chưa dùng để quyết định được |
-| Giáo viên chỉ cần nếu muốn kiểm kho câu | Thử soạn 12 câu bằng AI: 1 câu sai đáp án | Bắt buộc có người duyệt một lần trước khi bán |
-| Khả năng khác biệt 7/10 | Dora, Mathstudy, Losan và Mầm đã làm gần hết gói này, phần lớn miễn phí hoặc rẻ hơn | Claude chấm 2/10 |
-| Ở bản tính lại: mỗi lượt gọi AI trả 350 tới 650 token | Đo: trung bình 1.900 tới 2.800, vì model suy nghĩ trước khi trả lời | Thấp 4 tới 5 lần, tổng tiền vẫn nhỏ |
-| Ở bản tính lại: Railway mức giữa 378.000đ một tháng | Đo: app nhỏ và Postgres dùng khoảng 0,2 GB RAM | Cao khoảng 2,5 lần so với nhu cầu lúc đầu |
-| 344.203 lượt thi, Toán 92.173, tám đợt | Khớp trang gốc [1] | Đúng |
+Cột hai là câu trả lời tối 23/12, trước khi Codex tính kỹ. Cột ba là bản Codex tự tính lại trong đêm.
 
-Các phép cộng, nhân và hoà vốn trong bản phân tích của Codex đều đúng. Chỗ lệch nằm ở số đầu vào.
+| Chủ đề | Lúc đầu | Codex tự sửa | Đo và kiểm lại |
+|---|---|---|---|
+| AI cho một khách | 5.000đ, ghi là giả định | Khoảng 100đ, nên dự trù 500đ | 359 tới 589đ với Haiku 5.5, 4.400đ với Sonnet 5.6. Dự trù 500đ là vừa |
+| Token mỗi lượt gọi | Không nói | Trả về 350 tới 650 token | Trung bình 1.900 tới 2.800, vì model suy nghĩ trước khi trả lời. Tổng tiền vẫn nhỏ |
+| Hạ tầng | 4.000đ một khách | Chi phí cố định, mức giữa 378.000đ một tháng | Đúng là chi phí cố định. App nhỏ cần 131.000 tới 154.000đ một tháng, 378.000đ là mức dự phòng |
+| Tìm khách | 25.000đ, ghi là giả định | Vẫn là giả định, dặn phải đo cả công | Tự đăng nhóm thì gần như 0đ tiền mặt nhưng khoảng 40 phút công. Quảng cáo thì khoảng 82.500đ |
+| Còn lại mỗi đơn | 65.000đ | 54.217đ, đã trừ 13.333đ công hỗ trợ | Giữ các giả định đó nhưng để công ra ngoài thì còn 68.130đ. Theo từng kênh thì từ 10.630 tới 93.130đ |
+| Tìm lỗi lặp lại | AI phân tích để tìm lỗi lặp | Máy chấm, AI chỉ xếp lỗi vào danh mục, kèm bằng chứng | Không cần AI nếu mỗi ý đã gắn sẵn mã lỗi. Đếm mã thì báo 13 lỗi, đúng 12. AI báo 15, đúng 13 |
+| Giáo viên | Chỉ cần nếu muốn kiểm kho câu | Phải kiểm kho một lần trước khi bán | Đúng như bản sửa. AI soạn thử 12 câu thì 1 câu sai đáp án |
+| Khác biệt so với đối thủ | 7/10, lúc mới so với kho đề 39.000đ | 3/10 | Claude chấm 2/10 |
+| Quy mô | Hơn 344.000 lượt thi, Toán 92.173, tám đợt | Giữ nguyên | Khớp trang gốc [1] |
+
+Các phép cộng, nhân và hoà vốn của Codex đều đúng. Chỗ lệch nằm ở số đầu vào, và phần lớn đã được chính Codex sửa trước khi đọc báo cáo này.
 
 ## Railway
 
@@ -89,6 +127,7 @@ Các phép cộng, nhân và hoà vốn trong bản phân tích của Codex đ�
 - Gói miễn phí cho 5 USD tiền dùng mỗi tháng, nhưng app và Postgres ngủ sau 5 tới 10 phút không có khách, chỉ chứa 0,5 GB và không gắn được tên miền riêng cho app [3]. Dựng thử thì được, bán hàng thì nên lên Hobby.
 - Phải tự bật lịch sao lưu. Railway chỉ bật sẵn cho gói Pro [4].
 - Lúc thử tay chưa cần Railway. Google Form, Google Sheets và Zalo là đủ.
+- Bảng này chưa có tiền sao lưu ngoài mùa thi và công sửa lỗi. Phần Tiền tính thêm công đó khi xét có nên làm web.
 
 ## Gọi API
 
@@ -113,7 +152,7 @@ Các phép cộng, nhân và hoà vốn trong bản phân tích của Codex đ�
 | Sonnet 5.6, mức thấp | 2 / 10 USD [7] | 4.400đ | 4,4 triệu |
 | Opus 5.6, giả sử cùng số token như Sonnet | 4 / 20 USD [7] | 8.801đ | 8,8 triệu |
 
-- Một bài chẩn đoán miễn phí tốn khoảng 42đ. Năm người thử mới có một người mua thì cũng chỉ 210đ.
+- Một bài chẩn đoán miễn phí tốn khoảng 42đ. Mười người thử mới có một người mua thì cũng chỉ 420đ.
 - Cho hỏi đáp tự do 20 tin thì thêm khoảng 500đ với Haiku, 10.000đ với Sonnet. Đây là giả định 2.000 token vào và 1.500 ra mỗi tin. Phải đặt giới hạn số tin.
 - **Cách rẻ nhất:** viết sẵn lời giải thích cho từng ý sai một lần rồi dùng lại cho mọi khách. Khi đó tiền AI theo khách gần bằng 0.
 - Giá API và Railway ở đây chưa gồm thuế và phí đổi ngoại tệ của thẻ, vì hai nơi này cộng thuế tuỳ địa chỉ thanh toán [2] [5]. Cộng thêm 15% thì mỗi khách vẫn dưới 700đ với Haiku.
@@ -134,7 +173,9 @@ Mẫu này nhỏ, nên cách đếm được chạy thêm trên 20.000 học sin
 | Rải 8 kiểu lỗi, mỗi kiểu 2 tới 4 ý, báo từ 2 ý sai | Bắt được 74%, báo đúng 94% | Bắt được 49%, báo đúng 74% |
 | Nhắm 3 kiểu lỗi, mỗi kiểu 6 ý, báo từ 3 ý sai | Bắt được 98%, báo đúng 99% | Bắt được 82%, báo đúng 95% |
 
-Vậy bài đầu tuần nên **nhắm 3 kiểu lỗi, mỗi kiểu 6 ý, báo lỗi từ 3 ý sai trở lên**. Học sinh thật khó đoán hơn giả lập, nên lời báo vẫn nên là "có thể em hay sai ở", không phải lời khẳng định.
+Vậy bài đầu tuần nên **nhắm 3 kiểu lỗi, mỗi kiểu 6 ý, báo lỗi từ 3 ý sai trở lên**. Lượt thử đầu kho chỉ có 2 kiểu lỗi thì chỉ nhắm 2 kiểu đó. Lời báo nên là "có thể em hay sai ở", không phải lời khẳng định.
+
+Mức 98% nhiều khả năng lạc quan: học sinh giả lập được tạo bằng chính bộ mã lỗi mà cách đếm dùng, và mỗi ý sai không liên quan tới ý khác. Trong lượt thử, hỏi học sinh vì sao chọn đáp án đó và nhờ giáo viên xác nhận nguyên nhân trên bài làm thật.
 
 **AI giải thích có đúng Toán không.** Claude đọc lại từng kết quả của ba cấu hình trong bảng đo token:
 
@@ -146,9 +187,11 @@ Vậy model rẻ đủ dùng để giải thích. Câu kết luận "đã giảm
 ## Kho câu hỏi
 
 - Một bạn chỉ yếu một kiểu lỗi cần tới 21 câu mới của đúng kiểu đó trong 7 ngày. Kho 100 câu rải đều 12 kiểu sẽ cạn sau hai, ba ngày.
-- Nên bắt đầu với **3 kiểu lỗi, khoảng 81 câu**: 63 câu luyện và 18 câu cho hai bài kiểm tra. Bản nhỏ nhất là 2 kiểu lỗi, 60 câu.
+- Mỗi kiểu lỗi cần 21 câu luyện, cộng 18 câu dùng chung cho hai bài kiểm tra. **Lượt thử đầu làm 2 kiểu lỗi, 60 câu. Cả mùa làm 3 kiểu lỗi, 81 câu.**
+- Chỉ mời mua khi bài miễn phí cho thấy bạn đó mắc đúng một kiểu lỗi có trong kho.
 - Tiền duyệt, giả định 10 phút một câu và 120.000đ một giờ: 60 câu 1,2 triệu, 81 câu 1,6 triệu, 150 câu 3 triệu, 400 câu 8 triệu.
-- Mức 120.000đ một giờ đã chừa rộng. HOCMAI và Galaxy tuyển biên tập viên Toán THPT 9 tới 12 triệu một tháng, tính ra khoảng 51.000 tới 68.000đ một giờ [10]. Nếu giáo viên lấy 200.000đ một giờ thì 150 câu tốn thêm khoảng 2,2 triệu.
+- Mức 120.000đ một giờ cao hơn lương biên tập viên Toán THPT toàn thời gian ở HOCMAI và Galaxy, khoảng 51.000 tới 68.000đ một giờ [10]. Nhưng thuê lẻ ít câu thường đắt hơn, và mỗi câu phải kiểm bốn ý, lời giải và mã lỗi.
+- **Duyệt 20 phút một câu với giá 200.000đ một giờ thì 81 câu tốn 5,4 triệu, không phải 1,6 triệu.** Khi đó phải bán 69 đơn mới lấy lại tiền mặt, thay vì 24. Nhờ giáo viên duyệt thử 18 câu đầu, bấm giờ, rồi mới chốt giá cho phần còn lại.
 - Giá thuê soạn thấy được trên một tin tuyển tháng 3/2026: 500.000đ cho bài 12 tới 30 câu THPT, tức 16.700 tới 41.700đ một câu [11]. Việc đó khác V-SAT nên chỉ để tham khảo.
 - Trong đêm, AI soạn thử 12 câu, 48 ý. Kiểm lại bằng tính toán thấy 1 ý sai đáp án. Học sinh trả tiền mà gặp đáp án sai thì mất luôn niềm tin, nên phải kiểm từng câu.
 - Chỉ dùng câu tự viết hoặc có giấy phép bằng văn bản. Không chép đề của trang khác, không xin học sinh chép đề thi thật.
@@ -172,11 +215,11 @@ Vậy model rẻ đủ dùng để giải thích. Câu kết luận "đã giảm
 
 Đó là chỗ nên nhắm, nhưng nó hẹp, và các nơi trên muốn thêm vào cũng không khó. Chưa ai trong hai bên mua để dùng bên trong các trang này.
 
-**Nên bán tới hết đợt thi kế tiếp, đừng bán đúng 7 ngày.** Thêm một tuần chỉ tốn khoảng 500đ AI. Cùng giá 99.000đ mà dùng được ba tuần thì gần ngang Dora. Đổi lại, muốn ba tuần không trùng câu thì cần khoảng 93 câu thay vì 81.
+**Giữ gói 7 ngày trong lượt thử đầu.** Dùng được ba tuần thì gần ngang giá Dora, nhưng một bạn chỉ yếu một kiểu lỗi sẽ cần 63 câu mới của đúng kiểu đó. Kho phủ 3 kiểu lỗi thì cần khoảng 207 câu thay vì 81, thêm khoảng 2,5 triệu tiền duyệt. Khi phỏng vấn, hỏi 7 ngày có đủ không rồi mới tính tới gói dài hơn.
 
-**Người làm đề miễn phí thì đông, người trả tiền thì ít.** Trên Thi Trên Máy Tính, đề minh hoạ Toán có 17.021 lượt, năm đề 15.000đ cộng lại 1.839 lượt [18]. Dù mọi lượt đó đều đã trả tiền thì cả năm đề cũng chỉ thu khoảng 28 triệu đồng. Đây là lượt chứ không phải người, và không rõ đếm từ khi nào.
+**Đề miễn phí có nhiều lượt làm hơn hẳn đề có giá.** Trên Thi Trên Máy Tính, đề minh hoạ Toán có 17.021 lượt, năm đề 15.000đ cộng lại 1.839 lượt [18]. Dù mọi lượt đó đều đã trả tiền thì cả năm đề cũng chỉ thu khoảng 28 triệu đồng. Đây là lượt chứ không phải người, không rõ đếm từ khi nào, và hai nhóm đề có thể là hai nhóm học sinh khác nhau. Nó cho thấy bán khó, không cho ra tỷ lệ mua.
 
-**Có sản phẩm tốt vẫn có thể không ai tới.** Mathstudy làm kỹ, miễn phí, và nói đúng câu "Câu đã sai một lần, lần sau gặp lại vẫn sai". Đề được đăng từ cuối tháng 9/2026. Tới ngày 24/12, 89 đề Toán 12 và thi thử đang hiện có tổng cộng khoảng 90 lượt làm công khai.
+**Có sản phẩm tốt vẫn có thể không ai tới.** Mathstudy làm kỹ, miễn phí, và nói đúng câu "Câu đã sai một lần, lần sau gặp lại vẫn sai". Đề được đăng từ cuối tháng 9/2026. Tới ngày 24/12, 89 đề Toán 12 và thi thử đang hiện có tổng cộng khoảng 90 lượt làm công khai. Có thể có thêm người dùng mà số này không đếm.
 
 **AI giải thích không còn là điểm bán.** Trong 500 học sinh THPT được khảo sát ở Cần Thơ, 87,4% đã dùng ChatGPT, nhiều nhất là để giải bài tập [19].
 
@@ -184,7 +227,7 @@ Vậy model rẻ đủ dùng để giải thích. Câu kết luận "đã giảm
 
 Chưa tìm được số đo nào cho một gói dưới 200.000đ bán cho học sinh lớp 12 ở Việt Nam. Hai mốc gần nhất:
 
-- Trên Thi Trên Máy Tính, mỗi đề có giá có số lượt làm bằng 4 tới 16% đề miễn phí cùng nhóm, trung bình 9% [18]. Giá ở đó là 15.000đ, không phải 99.000đ.
+- Trên Thi Trên Máy Tính, mỗi đề có giá có số lượt làm bằng 4 tới 16% đề miễn phí cùng nhóm, trung bình 9% [18]. Giá ở đó là 15.000đ, không phải 99.000đ, và đây là lượt làm chứ không phải tỷ lệ mua của cùng một nhóm người.
 - Một nơi dạy online có 1,7% tài khoản miễn phí chuyển sang trả phí [20].
 
 Vì vậy các bảng dưới giả định **10% người làm xong bài miễn phí sẽ trả 99.000đ**. Mức này hơi lạc quan.
@@ -215,17 +258,19 @@ Vậy nên cho Google Form tự chấm và Google Sheets tự đếm mã lỗi n
 
 **Vì sao nên mời người thi lại.** Ở kỳ V-ACT 2026, 109.799 trong 193.802 thí sinh thi cả hai đợt, tức 57%. Điểm trung bình của nhóm này chỉ tăng từ 696,3 lên 713,7 trên thang 1.200 [29]. Thi lại rất phổ biến, nhưng chỉ thi lại thôi thì điểm gần như giữ nguyên. V-SAT chưa công bố số tương tự.
 
-**Kế hoạch tới 8/1:**
+**Kế hoạch lượt thử đầu:**
 
 | Phần | Nội dung |
 |---|---|
 | Mục tiêu | 50 người làm xong bài miễn phí, từ 5 người trả tiền |
-| Đối tượng | Bạn vừa thi Toán đợt 1 ở Cần Thơ, đã hoặc sẽ đăng ký đợt 2, từng sai lại cùng một kiểu ở câu đúng/sai |
-| Lời chào | "Bạn hay mất điểm vì cùng một kiểu sai. Làm 9 câu miễn phí để biết đó là kiểu nào, rồi luyện đúng kiểu đó tới ngày thi." |
+| Đối tượng | Bạn đã thi Toán đợt 1 ở Cần Thơ và sẽ thi lại đợt 2 hoặc 3, từng sai lại cùng một kiểu ở câu đúng/sai |
+| Lời chào | "Bạn hay mất điểm vì cùng một kiểu sai. Làm 9 câu miễn phí để biết đó là kiểu nào, rồi luyện đúng kiểu đó trong 7 ngày." |
 | Mốc so giá | Mỗi lượt thi Toán ở Cần Thơ tốn 170.000đ lệ phí [1]. Gói 99.000đ rẻ hơn một lần thi lại |
+| Hoàn tiền | Trả lại đủ nếu giao bài trễ hẹn, hoặc nếu bạn đó xin trong 2 ngày đầu. Tiền của đơn chưa giao xong thì để riêng, không tiêu |
+| Hạn chót | Người mua cho đợt 2: hết 5/1. Duyệt xong kho luyện: tối 7/1. Đủ 50 người làm bài miễn phí: 19/2 |
 | Bằng chứng | Một báo cáo mẫu ẩn danh. Không hứa tăng điểm |
 | Kênh | Nhóm ôn thi sau khi xin phép quản trị viên, trả lời câu hỏi trong nhóm, bạn đã làm giới thiệu bạn khác |
-| Cần ghi lại | Số người xem, bấm, làm xong bài miễn phí, nghe giá, trả tiền, học đủ 5 ngày, giới thiệu. Ghi cả số phút bỏ ra cho từng việc |
+| Cần ghi lại | Số người xem, bấm, làm xong bài miễn phí, nghe giá, trả tiền, học đủ 5 ngày, giới thiệu. Ghi riêng số phút tìm khách và số phút giao bài |
 
 ## Tiền
 
@@ -252,7 +297,7 @@ Vậy một giờ công ra khoảng 80.000đ khi làm tay và 160.000đ khi có 
 
 **Chi cố định:**
 
-| Khoản | Lượt thử tới 17/1 | Cả mùa, làm tay | Cả mùa, có web |
+| Khoản | Lượt thử 50 người | Cả mùa, làm tay | Cả mùa, có web |
 |---|---:|---:|---:|
 | Duyệt câu hỏi | 1.200.000 (60 câu) | 1.620.000 (81 câu) | 1.620.000 (81 câu) |
 | AI soạn nháp và kiểm | 156.000 | 210.600 | 210.600 |
@@ -261,11 +306,11 @@ Vậy một giờ công ra khoảng 80.000đ khi làm tay và 160.000đ khi có 
 | Đăng ký hộ kinh doanh | 200.000 | 200.000 | 200.000 |
 | Dự phòng 10% | 155.600 | 203.060 | 315.060 |
 | **Tổng tiền mặt** | **1.711.600** | **2.233.660** | **3.465.660** |
-| Công cố định | khoảng 40 giờ | khoảng 45 giờ | khoảng 95 giờ |
+| Công cố định | khoảng 40 giờ | khoảng 45 giờ | khoảng 121 giờ |
 
 Tên miền tính theo phí nhà nước, trang bán lẻ có nơi để giá 530.000đ năm đầu [31]. Đổi lại có thể bằng 0: từ 1/1/2027, hộ kinh doanh chưa có tên miền quốc gia được miễn phí một tên miền .biz.vn trong 3 năm, công dân từ 18 tới 23 tuổi được miễn phí một tên miền .id.vn [32]. Phí đăng ký hộ kinh doanh do địa phương đặt, chưa thấy mức chính thức nên lấy số cao hơn trong hai số gặp được.
 
-Số giờ cố định cũng là giả định: 15 phút một câu để soạn và kiểm, 25 giờ để phỏng vấn, dựng Form và chạy thử, 50 giờ để dựng web.
+Số giờ cố định cũng là giả định: 15 phút một câu để soạn và kiểm, 25 giờ để phỏng vấn, dựng Form và chạy thử. Có web thì thêm 50 giờ dựng và 26 giờ sửa lỗi, sao lưu, tính 2 giờ một tuần trong 13 tuần bán.
 
 **Chia tiền thử làm hai chặng** để mất ít nhất nếu không ai mua:
 
@@ -274,7 +319,7 @@ Số giờ cố định cũng là giả định: 15 phút một câu để soạ
 | Trước khi mời | Duyệt 18 câu cho hai bài kiểm tra, đăng ký hộ kinh doanh | 667.480 |
 | Khi có 3 người trả tiền | Duyệt 42 câu luyện, mất khoảng 7 giờ của giáo viên | 1.044.120 |
 
-Phải hẹn giáo viên từ trước để kịp duyệt trong hai, ba ngày. Không kịp thì hoàn tiền cho khách.
+Phải hẹn giáo viên từ trước để kịp duyệt trong hai, ba ngày. Không kịp thì hoàn tiền cho khách. Nếu giáo viên lấy giá cao như ở phần Kho câu hỏi thì hai chặng thành khoảng 1,6 và 3,2 triệu.
 
 **Bán bao nhiêu thì lấy lại tiền mặt cả mùa:**
 
@@ -284,29 +329,30 @@ Phải hẹn giáo viên từ trước để kịp duyệt trong hai, ba ngày. 
 | Gia sư, hoa hồng 30% | 36 đơn | 55 đơn |
 | Quảng cáo Facebook | 211 đơn | 327 đơn |
 
-Muốn trả công mình 100.000đ một giờ thì làm tay không bao giờ hoà, vì 70 phút công đã hơn số tiền còn lại của một đơn. Có web thì cần khoảng 374 đơn.
+Muốn trả công mình 100.000đ một giờ thì làm tay không bao giờ hoà, vì 70 phút công đã hơn số tiền còn lại của một đơn. Có web thì cần khoảng 449 đơn.
 
 **Kịch bản cả mùa**, khách đều từ nhóm, 10% trả tiền:
 
 | Số đơn | Người phải làm xong bài miễn phí | Doanh thu | Làm tay còn lại | Mỗi giờ | Có web còn lại | Mỗi giờ |
 |---:|---:|---:|---:|---:|---:|---:|
-| 46, mức thấp của repo | 460 | 4,6 triệu | 2,1 triệu | 21.000đ | 0,8 triệu | 7.000đ |
-| 100 | 1.000 | 9,9 triệu | 7,1 triệu | 44.000đ | 5,8 triệu | 38.000đ |
-| 150 | 1.500 | 14,9 triệu | 11,7 triệu | 53.000đ | 10,5 triệu | 57.000đ |
-| 300 | 3.000 | 29,7 triệu | 25,7 triệu | 65.000đ | 24,5 triệu | 91.000đ |
-| 460, mức giữa của repo | 4.600 | 45,5 triệu | 40,6 triệu | 70.000đ | 39,4 triệu | 108.000đ |
+| 46, mức thấp của repo | 460 | 4,6 triệu | 2,1 triệu | 21.000đ | 0,8 triệu | 6.000đ |
+| 100 | 1.000 | 9,9 triệu | 7,1 triệu | 44.000đ | 5,8 triệu | 33.000đ |
+| 150 | 1.500 | 14,9 triệu | 11,7 triệu | 53.000đ | 10,5 triệu | 50.000đ |
+| 300 | 3.000 | 29,7 triệu | 25,7 triệu | 65.000đ | 24,5 triệu | 83.000đ |
+| 460, mức giữa của repo | 4.600 | 45,5 triệu | 40,6 triệu | 70.000đ | 39,4 triệu | 101.000đ |
 
 - Để so: việc biên tập câu hỏi Toán THPT đang trả khoảng 51.000 tới 68.000đ một giờ [10]. Dưới khoảng 150 đơn thì làm gói này kém hơn đi làm thuê đúng nghề đó.
 - 100 đơn cần 1.000 người làm xong bài miễn phí, gấp hơn mười lần toàn bộ lượt làm công khai của Mathstudy. Đây là chỗ khó nhất của cả kế hoạch.
 - Mức cao 2.208 đơn của repo cần khoảng 22.000 người, nhiều hơn cả 17.021 lượt của đề Toán miễn phí đông nhất trên Thi Trên Máy Tính. Không nên dùng mức đó để quyết định.
-- **Web chỉ bõ công từ khoảng 110 tới 130 đơn.** Nó tốn thêm khoảng 1,2 triệu đồng và 50 giờ, đổi lại bớt 35 phút mỗi đơn. Phép tính này chưa kể khả năng có web thì nhiều người mua hơn.
+- **Web chỉ bõ công khi còn ít nhất khoảng 150 tới 170 đơn để bán.** Nó tốn thêm khoảng 1,2 triệu đồng, 50 giờ dựng và 26 giờ bảo trì, đổi lại bớt 35 phút mỗi đơn. Phép tính này chưa kể khả năng có web thì nhiều người mua hơn.
+- **Mùa này nhiều khả năng chưa cần web.** Theo lịch ở phần Việc cần làm, khoảng 18/3 mới đủ dữ liệu để quyết định. Dựng xong thì chỉ còn khoảng 57% số đơn, nên cả mùa phải nhìn thấy trước khoảng 260 đơn thì web mới đáng làm ngay.
 
-**Dòng tiền ở mức 100 đơn, làm tay**, nghìn đồng. Sâu nhất là trong tháng 1, khi phải ứng khoảng 1,5 triệu:
+**Dòng tiền ở mức 100 đơn, làm tay**, nghìn đồng. Sâu nhất là trong tháng 1, có lúc phải ứng tới khoảng 1,7 triệu:
 
 | Tháng | Đơn | Thu | Chi theo đơn | Chi cố định | Cộng dồn cuối tháng |
 |---|---:|---:|---:|---:|---:|
-| 12/2026 | 2 | 198 | 12 | 667 | -481 |
-| 1/2027 | 7 | 693 | 41 | 1.044 | -873 |
+| 12/2026 | 0 | 0 | 0 | 667 | -667 |
+| 1/2027 | 9 | 891 | 53 | 1.044 | -873 |
 | 2/2027 | 5 | 495 | 29 | 522 | -930 |
 | 3/2027 | 29 | 2.871 | 170 | 0 | 1.771 |
 | 4/2027 | 21 | 2.079 | 123 | 0 | 3.727 |
@@ -322,15 +368,30 @@ Muốn trả công mình 100.000đ một giờ thì làm tay không bao giờ ho
 | 20% người làm bài miễn phí trả tiền | 7,1 triệu | 55.000đ |
 | Chỉ 5% trả tiền | 7,0 triệu | 31.000đ |
 | Mọi khách đến từ quảng cáo Facebook | -1,2 triệu | âm |
-| Trả hoa hồng 30% cho mọi đơn | 4,1 triệu | 33.000đ |
+| Trả hoa hồng 30% cho mọi đơn | 4,1 triệu | 29.000đ |
 | Thuê trọn gói soạn câu, 80.000đ một câu | 1,7 triệu | 11.000đ |
+| Tìm khách hoặc giao bài tốn gấp đôi công | 7,1 triệu | 33.000đ |
+| Duyệt 20 phút một câu, giáo viên lấy 200.000đ một giờ | 2,9 triệu | 18.000đ |
 | Kho 150 câu thay vì 81 | 5,4 triệu | 30.000đ |
 | Giảm giá còn 59.000đ | 3,3 triệu | 20.000đ |
 | Tăng giá lên 129.000đ, số đơn không đổi | 9,9 triệu | 61.000đ |
 | Hoàn tiền 15% | 6,1 triệu | 38.000đ |
 | AI đắt gấp 10 | 6,3 triệu | 39.000đ |
 
-Dòng hoa hồng đã tính 3 giờ gặp và hỗ trợ cho mỗi gia sư, mỗi người mang về 10 đơn. Giảm giá xuống 59.000đ thì phải bán gấp 1,7 lần mới giữ nguyên lãi, xuống 39.000đ thì gấp 2,6 lần, mà mỗi đơn vẫn tốn chừng đó công. Không nên đua giá với kho đề 39.000đ.
+Dòng hoa hồng đã tính 3 giờ gặp và hỗ trợ cho mỗi gia sư, mỗi người mang về 10 đơn. Cả hoa hồng lẫn quảng cáo vẫn phải xem lại 10 bài miễn phí cho mỗi đơn.
+
+**Con số nào quyết định việc gì.** Codex nêu ra khi phản biện, tính tại 100 đơn làm tay:
+
+| Giả định | Phút một đơn | Mỗi giờ | Web bõ công từ |
+|---|---:|---:|---:|
+| Như bảng gốc | 70 | 44.000đ | 150 tới 170 đơn |
+| Tìm khách tốn gấp đôi công | 100 | 33.000đ | 150 tới 170 đơn |
+| Giao bài mất 60 phút thay vì 30 | 100 | 33.000đ | 80 tới 90 đơn |
+| Giao bài chỉ mất 10 phút | 50 | 55.000đ | 350 tới 400 đơn |
+
+Tỷ lệ mua và công tìm khách quyết định có nên làm tiếp. Công giao bài quyết định có nên làm web. Vì vậy trong lượt thử phải ghi riêng số phút của hai việc này.
+
+Giảm giá xuống 59.000đ thì phải bán gấp 1,7 lần mới giữ nguyên lãi, xuống 39.000đ thì gấp 2,6 lần, mà mỗi đơn vẫn tốn chừng đó công. Không nên đua giá với kho đề 39.000đ.
 
 ## Bao nhiêu người thì đủ để quyết định
 
@@ -347,7 +408,11 @@ Dòng hoa hồng đã tính 3 giờ gặp và hỗ trợ cho mỗi gia sư, mỗ
 - **3 tới 4 người:** thử thêm 50 người, chỉ đổi một thứ.
 - **Từ 5 người:** đi tiếp, vẫn làm tay.
 
-Chưa đủ 50 người tới 8/1 thì đếm tiếp ở đợt sau, hạn cuối 19/2. Hai đợt mà không kéo nổi 50 người cũng là một câu trả lời: đăng nhóm miễn phí không đủ khách.
+**Ngưỡng này không đủ để quyết định làm web.** Nếu tỷ lệ mua thật là 10% thì chỉ khoảng một phần ba cơ hội có hai lượt liền đều đạt từ 5 người. Vì vậy hãy cộng hai lượt lại và đòi **từ 10 người mua trên 100 người**. Khi tỷ lệ thật chỉ 5% thì cơ hội lọt qua ngưỡng đó là khoảng 3%, so với 10% nếu chỉ nhìn một lượt 50 người.
+
+**Cách đếm giảm lỗi:** dùng câu mới có độ khó tương đương, cho gặp bẫy đó số lần bằng nhau ở hai bài kiểm tra, và tính cả người bỏ dở vào mẫu. Với 5 người mua thì 4 người phải đạt mới qua mốc 70%, nên chỉ một người bỏ học đã làm đổi kết quả. Coi đó là dấu hiệu, chưa phải bằng chứng.
+
+Đếm cộng dồn từ ngày mở bài miễn phí tới 19/2. Tới hạn mà chưa kéo nổi 50 người thì đó cũng là một câu trả lời: đăng nhóm miễn phí không đủ khách.
 
 ## Bán theo đợt thi
 
@@ -355,7 +420,7 @@ Gói 7 ngày phải bắt đầu ít nhất 7 ngày trước ngày thi, nên kho
 
 | Khoảng bán | Trước đợt | Đăng ký đóng | Phần đơn cả mùa | Ghi chú |
 |---|---|---|---:|---|
-| 28/12 tới 8/1 | 2, thi 15-17/1 | 5/1 | 6% | Điểm đợt 1 tới 4/1 mới có |
+| 28/12 tới 8/1 | 2, thi 15-17/1 | 5/1 | 6% | Rất sát: đủ người mua trước hết 5/1, kho duyệt xong tối 7/1 |
 | 18/1 tới 19/2 | 3, thi 26-28/2 | 14/2 | 8% | Dài nhất, nhưng vướng Tết, mùng 1 là 6/2 |
 | 1/3 tới 11/3 | 4, thi 18-21/3 | 6/3 | 12% | |
 | 22/3 tới 31/3 | 5, thi 7-11/4 | 24/3 | 18% | Ngắn nhất |
@@ -363,7 +428,8 @@ Gói 7 ngày phải bắt đầu ít nhất 7 ngày trước ngày thi, nên kho
 | 17/5 tới 8/6 | 7, thi 15-20/6 | 2/6 | 31% | Trùng tuần cuối ôn thi tốt nghiệp 11-12/6 [33] |
 
 - Đợt 8 thi từ 30/6, chỉ còn 21 tới 23/6 để bán nên không tính vào.
-- Ba khoảng cuối chiếm khoảng ba phần tư số đơn. Nếu hai đợt đầu đạt thì web chỉ cần xong trước giữa tháng 3. Hai đợt đầu dùng để học, không phải để kiếm tiền.
+- Ba khoảng cuối chiếm khoảng ba phần tư số đơn. Hai khoảng đầu dùng để học, không phải để kiếm tiền.
+- Đừng dồn sức cho đợt 2. Lịch chỉ khớp nếu mọi việc trôi chảy, nên đợt 3 mới là lượt thử chính.
 - Điểm thường có khi đăng ký đợt sau sắp đóng hoặc đã đóng. Nên mời ngay sau ngày thi, đừng đợi có điểm.
 
 ## Thuế và luật
@@ -374,10 +440,10 @@ Phần này đọc từ văn bản gốc, không thay cho luật sư hay kế to
 |---|---|---|
 | Thuế | Doanh thu tới 1 tỷ đồng một năm thì không phải nộp thuế giá trị gia tăng và thu nhập cá nhân, từ 1/1/2026 [34]. Mức đó bằng khoảng 10.100 đơn | Vẫn phải gửi thông báo doanh thu, báo cơ quan thuế mọi tài khoản và ví dùng để bán hàng, và ghi sổ kế toán [35]. Có khách trả tiền trong tháng 12/2026 thì hạn là 31/1/2027. Bắt đầu bán từ tháng 1/2027 thì hai hạn là 31/7/2027 và 31/1/2028 |
 | Đăng ký kinh doanh | Người làm dịch vụ thu nhập thấp được miễn, mức thấp do tỉnh đặt [36]. Chưa tìm thấy mức của Cần Thơ | Đăng ký hộ kinh doanh trước khi thu tiền cho chắc. Nộp ở cấp xã, có kết quả trong 3 ngày làm việc |
-| Dạy thêm | Dạy thêm thu tiền thì phải đăng ký kinh doanh, công khai học phí và được cha mẹ đồng ý [26]. Bộ Giáo dục và Đào tạo nói dạy online cũng tính [37]. Chưa thấy nơi nào nói về gói tự học máy chấm | Đừng gọi là lớp học hay gia sư, đừng có người giảng hằng ngày. Vẫn xin phụ huynh đồng ý. Hỏi Sở Giáo dục và Đào tạo |
+| Dạy thêm | Dạy thêm thu tiền thì phải đăng ký kinh doanh, công khai học phí và được cha mẹ đồng ý [26]. Bộ Giáo dục và Đào tạo nói dạy online cũng tính [37]. Chưa thấy nơi nào nói về gói tự học máy chấm | Đổi tên gọi không quyết định được, cách làm mới quyết định: câu soạn sẵn, máy chấm, không ai giảng hằng ngày. Vẫn xin phụ huynh đồng ý. Hỏi Sở Giáo dục và Đào tạo trước khi nhận tiền |
 | Giáo viên duyệt câu hỏi | Giáo viên trường công không được quản lý, điều hành việc dạy thêm ngoài trường [26] | Chỉ thuê duyệt câu hỏi, không để đứng tên hay cùng làm chủ |
 | Trang web | Web có nút đặt hàng phải được xác nhận thông báo trước khi chạy, phản hồi trong 3 ngày làm việc [38]. Web tự bán hàng dù không có nút đặt hàng vẫn phải công bố chủ web, chính sách bảo mật, cách khiếu nại, và báo cáo trước 15/2 hằng năm [39] | Lúc bán qua Zalo và Google Form thì theo Claude chưa cần. Làm khi mở web |
-| Dữ liệu học sinh | Dùng công cụ đặt ở nước ngoài để xử lý dữ liệu nhận ra được một người thì phải lập hồ sơ trong 60 ngày. Dữ liệu đã khử nhận dạng thì không còn là dữ liệu cá nhân [40] | Google Form và AI chỉ nhận mã học sinh, câu hỏi và đáp án. Tên và số điện thoại để riêng, không đưa vào Form. Không ghi lại từng lần bấm hay thời gian xem trang |
+| Dữ liệu học sinh | Thông tin còn giúp nhận ra một người là dữ liệu cá nhân. Phải có sự đồng ý rõ ràng cho từng mục đích. Dùng công cụ đặt ở nước ngoài để xử lý thì phải lập hồ sơ trong 60 ngày [40]. Theo Claude và Codex, mã học sinh mà bạn còn giữ bảng ghép với tên thì vẫn tính | Ghi rõ thu gì, để làm gì, giữ bao lâu, xin xoá ở đâu, và cho bấm đồng ý. Chỉ mình bạn mở được bảng ghép mã với tên. AI chỉ nhận câu hỏi và đáp án, không kèm tên hay mã. Không ghi lại từng lần bấm. Xoá khi hết việc |
 | Luật AI | Danh mục rủi ro cao có ba mục về giáo dục, mục nào cũng kèm điều kiện: nội dung không kiểm soát trên quy mô lớn, chấm điểm làm căn cứ chính thức, theo dõi bằng sinh trắc học [41] | Theo Claude, gói này không thuộc mục nào. Tự ghi một trang phân loại và ghi rõ chỗ nào do AI viết |
 | Bản quyền đề | Được trích dẫn hợp lý, nhưng ngoại lệ đó không áp dụng cho việc làm tuyển tập [42] | Kho câu bán lấy tiền chỉ dùng câu tự viết hoặc có giấy phép |
 
@@ -410,21 +476,23 @@ Vậy thi tốt nghiệp là đích sau này, không phải phao cứu nếu V-S
 
 | Khi nào | Việc | Dừng nếu |
 |---|---|---|
-| 24/12 | Xin phép quản trị viên các nhóm. Tìm một giáo viên Toán nhận duyệt 60 câu. Gửi câu hỏi về dạy thêm cho Sở Giáo dục và Đào tạo | Không tìm được người duyệt trước 2/1 |
-| 25 tới 28/12 | Đăng khảo sát sau giờ thi, lấy 15 phản hồi hợp lệ. Phỏng vấn 5 bạn trong số đó. Cho xem Dora, Mathstudy và Mầm rồi hỏi vì sao vẫn cần thêm một gói trả tiền | Dưới 3 bạn tự nhắc tới lỗi lặp lại, hoặc dưới 3 bạn nói được vì sao các nơi đó chưa đủ |
-| 28 tới 31/12 | Phỏng vấn đạt thì mới nộp hồ sơ hộ kinh doanh, có kết quả trong 3 ngày làm việc. Chọn 2 hoặc 3 kiểu lỗi được nhắc nhiều nhất. Soạn 60 câu, duyệt trước 18 câu cho hai bài kiểm tra | |
-| Tới 8/1 | Đăng bài miễn phí 9 câu bằng Google Form tự chấm. Ai làm xong thì báo kiểu lỗi và mời mua giá thật. Bạn nào dưới 18 tuổi thì xin phụ huynh đồng ý | 0 tới 2 trên 50 người trả đủ tiền |
-| Khi đủ 3 người trả tiền | Duyệt tiếp 42 câu luyện | |
-| 6 tới 14/1 | Chạy tay bằng Google Form và Zalo. Ghi số phút cho từng khách | |
-| 18/1 tới 19/2 | Lặp lại với 50 người mới, vẫn làm tay | Dưới 5 trên 50 người trả tiền, hoặc dưới 70% người mua học đủ 5 ngày và giảm lỗi |
-| Tháng 2 tới giữa tháng 3 | Hai đợt đều đạt và đủ người để bán thêm khoảng 110 đơn thì mới làm web nhỏ và mở Railway Hobby | |
-| Cuối tháng 3 tới tháng 6 | Bán chính | |
+| 24/12 | Xin phép quản trị viên các nhóm. Ghi số thành viên và số bài mới trong tuần của từng nhóm. Tìm một giáo viên Toán nhận duyệt 60 câu, hỏi giá theo câu. Gửi câu hỏi về dạy thêm cho Sở Giáo dục và Đào tạo | Không tìm được người duyệt trước 2/1 |
+| 25 tới 28/12 | Đăng khảo sát sau giờ thi, lấy 15 phản hồi hợp lệ. Phỏng vấn 5 bạn trong số đó. Cho xem Dora, Mathstudy và Mầm rồi hỏi vì sao vẫn cần thêm một gói trả tiền. Hỏi 7 ngày có đủ không | Dưới 3 bạn tự nhắc tới lỗi lặp lại, hoặc dưới 3 bạn nói được vì sao các nơi đó chưa đủ |
+| 28 tới 31/12 | Phỏng vấn đạt thì mới nộp hồ sơ hộ kinh doanh, có kết quả trong 3 ngày làm việc. Chọn 2 kiểu lỗi được nhắc nhiều nhất. Soạn 60 câu, 21 câu luyện cho mỗi kiểu và 18 câu kiểm tra. Nhờ duyệt trước 18 câu cho hai bài kiểm tra và bấm giờ để chốt giá | |
+| 1 tới 5/1 | Có giấy đăng ký và 18 câu đã duyệt thì mở bài miễn phí 9 câu bằng Google Form tự chấm. Cuối Form dặn bạn nhắn mã của mình qua Zalo để nhận kiểu lỗi, rồi mời mua giá thật. Ghi rõ ngày giao bài và điều kiện hoàn tiền. Bạn nào dưới 18 tuổi thì xin phụ huynh đồng ý | Chưa có giấy đăng ký, chưa duyệt xong 18 câu, hoặc hết 5/1 chưa đủ 3 người mua: bỏ qua đợt 2, trả lại tiền, hoặc chuyển sang đợt 3 nếu khách đồng ý |
+| 5 tới 14/1 | Chỉ khi đủ 3 người mua: duyệt 42 câu luyện xong trong tối 7/1, cho học từ 8 tới 14/1 | Tối 7/1 chưa duyệt xong thì hoàn tiền đủ, hoặc chuyển sang đợt 3 nếu khách đồng ý |
+| 6/1 tới 19/2 | **Lượt thử chính**, mời người nhắm đợt 3 cho tới khi đủ 50 người làm xong bài miễn phí. Ghi riêng số phút tìm khách và giao bài | 0 tới 2 trên 50 người trả đủ tiền |
+| 20/2 tới 11/3 | Thêm 50 người mới, vẫn làm tay | 0 tới 2 trên 50 người trả đủ tiền, hoặc dưới 70% người mua học đủ 5 ngày và giảm lỗi |
+| Khoảng 18/3 | Người mua cuối của lượt thứ hai đã học xong và làm bài kiểm tra. Đủ bốn điều ở phần Phán quyết thì mới làm web nhỏ và mở Railway Hobby. Không thì bán tiếp bằng tay | |
+| 22/3 tới 8/6 | Bán chính | |
 
 ## Chưa biết
 
 - Có ai chịu trả 99.000đ khi Dora bán 30 ngày cùng giá, kho đề V-SAT trọn môn 39.000đ, và web ôn câu sai thì miễn phí không.
 - Một người làm xong bài miễn phí có thật chỉ tốn 3 phút đăng và trả lời không. Con số này quyết định mỗi giờ làm được bao nhiêu.
+- Giáo viên duyệt một câu mất bao lâu và lấy giá nào. Hai con số này kéo tiền lãi ở mức 100 đơn từ 7,1 xuống 2,9 triệu.
 - Bao nhiêu người thật sự thi lại Toán V-SAT. Số công bố là lượt thi, không phải số người.
+- Các nhóm ôn V-SAT đông bao nhiêu người và có cho đăng không. Không tìm thấy số công khai.
 - Bảy ngày luyện có làm giảm lỗi lặp không.
 - Trường nào còn nhận V-SAT năm 2027 và 2028. HUTECH và UEF dự kiến bỏ [47], xem danh sách trong [V_SAT.md](V_SAT.md) và kiểm lại sau ngày 31/12.
 
@@ -434,6 +502,7 @@ Vậy thi tốt nghiệp là đích sau này, không phải phao cứu nếu V-S
 - RAM và CPU đo trong Docker trên máy tính cá nhân, với app tối giản. App thật sẽ nặng hơn, nên các bảng tiền dùng mức chừa rộng.
 - Số lượt làm đề và số người theo dõi đọc trên trang công khai khoảng 1 giờ sáng 24/12/2026, sẽ thay đổi.
 - Cách tính tiền, giá, kênh bán và nghiên cứu người dùng theo skill business-analyst và user-research, cùng bản công khai của ba bộ skill small-business, marketing và finance của Anthropic.
+- Codex đọc lại ba lượt, chạy riêng và chỉ có quyền đọc. Codex tính lại từ các đầu vào của mô hình, không kiểm lại từng nguồn.
 - Bốn nghiên cứu con chạy qua đêm bằng sleepytoken: pháp lý và thuế, kho câu hỏi, tiền tìm khách, phản biện và mở rộng.
 
 ## Nguồn
