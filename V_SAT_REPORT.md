@@ -16,7 +16,7 @@ Mỗi con số thuộc một trong ba loại. **Đo** là chạy thử thật tr
 | Mỗi đơn 99.000đ còn lại bao nhiêu? | Khoảng 68.500đ tiền mặt, nếu tốn 25.000đ để có một khách |
 | Bán bao nhiêu thì hoà? | Khoảng 76 đơn để lấy lại tiền mặt. Khoảng 312 đơn nếu tính cả công của bạn 100.000đ một giờ |
 | Tiền mất nhiều nhất ở đâu? | Tìm khách và làm kho câu hỏi, không phải máy chủ hay AI |
-| Thử rồi dừng thì mất bao nhiêu? | Khoảng 1,7 triệu đồng và 40 giờ, nếu dừng đúng hẹn ngày 17/1 |
+| Thử rồi dừng thì mất bao nhiêu? | Khoảng 0,7 triệu đồng nếu không ai mua. Khoảng 1,7 triệu và 40 giờ nếu chạy hết lượt thử tới 17/1 |
 
 ## Phán quyết
 
@@ -106,6 +106,7 @@ Các phép cộng, nhân và hoà vốn trong bản phân tích của Codex đ�
 - Một bài chẩn đoán miễn phí tốn khoảng 42đ. Năm người thử mới có một người mua thì cũng chỉ 210đ.
 - Cho hỏi đáp tự do 20 tin thì thêm khoảng 500đ với Haiku, 10.000đ với Sonnet. Đây là giả định 2.000 token vào và 1.500 ra mỗi tin. Phải đặt giới hạn số tin.
 - **Cách rẻ nhất:** viết sẵn lời giải thích cho từng ý sai một lần rồi dùng lại cho mọi khách. Khi đó tiền AI theo khách gần bằng 0.
+- Giá API và Railway ở đây chưa gồm thuế và phí đổi ngoại tệ của thẻ, vì hai nơi này cộng thuế tuỳ địa chỉ thanh toán [2] [5]. Cộng thêm 15% thì mỗi khách vẫn dưới 700đ với Haiku.
 - Các bảng dưới dùng mức 500đ một khách.
 
 **AI chẩn đoán có đúng không.** Thử trên 12 học sinh giả lập. Mỗi bạn mang 0 tới 3 lỗi, sai 80% khi gặp đúng lỗi đó và lỡ tay 8% ở chỗ khác:
@@ -124,6 +125,13 @@ Mẫu này nhỏ, nên cách đếm được chạy thêm trên 20.000 học sin
 | Nhắm 3 kiểu lỗi, mỗi kiểu 6 ý, báo từ 3 ý sai | Bắt được 98%, báo đúng 99% | Bắt được 82%, báo đúng 95% |
 
 Vậy bài đầu tuần nên **nhắm 3 kiểu lỗi, mỗi kiểu 6 ý, báo lỗi từ 3 ý sai trở lên**. Học sinh thật khó đoán hơn giả lập, nên lời báo vẫn nên là "có thể em hay sai ở", không phải lời khẳng định.
+
+**AI giải thích có đúng Toán không.** Claude đọc lại từng kết quả của ba cấu hình trong bảng đo token:
+
+- 36 lời giải thích khi đã có sẵn đáp án: không có lỗi Toán. Có 1 mẹo tự kiểm tra vô ích.
+- 6 báo cáo cuối tuần: không sai số liệu. Nhưng 3 trong 4 báo cáo của Haiku nói một kiểu lỗi "đã giảm" khi học sinh mới gặp nó 2 lần trong mỗi bài kiểm tra, dù lời nhắc đã dặn trường hợp đó phải nói chưa đủ căn cứ. Hai báo cáo của Sonnet thì ghi rõ là chưa đủ căn cứ.
+
+Vậy model rẻ đủ dùng để giải thích. Câu kết luận "đã giảm" hay "chưa đủ căn cứ" thì nên để hệ thống tính theo luật, AI chỉ diễn đạt lại.
 
 ## Kho câu hỏi
 
@@ -167,6 +175,7 @@ Chưa tìm được số liệu nào về tiền để có một khách, cho gó
 | Mục tiêu | 10 người đúng đối tượng nghe giá thật, từ 5 người trả tiền |
 | Đối tượng | Bạn vừa thi Toán đợt 1 ở Cần Thơ, đã hoặc sẽ đăng ký đợt 2, từng sai lại cùng một kiểu ở câu đúng/sai |
 | Lời chào | "Bạn hay mất điểm vì cùng một kiểu sai. Làm 9 câu miễn phí để biết đó là kiểu nào, rồi luyện đúng kiểu đó trong 7 ngày." |
+| Mốc so giá | Mỗi lượt thi Toán ở Cần Thơ tốn 170.000đ lệ phí [1]. Gói 99.000đ rẻ hơn một lần thi lại |
 | Bằng chứng | Một báo cáo mẫu ẩn danh. Không hứa tăng điểm |
 | Kênh | Nhóm ôn thi sau khi xin phép quản trị viên, trả lời câu hỏi trong nhóm, bạn đã làm giới thiệu bạn khác |
 | Cần ghi lại | Số người xem, bấm, làm xong bài miễn phí, nghe giá, trả tiền, học đủ 5 ngày, giới thiệu. Ghi cả số giờ bỏ ra |
@@ -199,6 +208,17 @@ Chưa tìm được số liệu nào về tiền để có một khách, cho gó
 | Công của bạn | khoảng 40 giờ | khoảng 135 giờ |
 
 Tên miền tính theo phí nhà nước, trang bán lẻ có nơi để giá 530.000đ năm đầu [30]. Đổi lại có thể bằng 0: từ 1/1/2027, hộ kinh doanh chưa có tên miền quốc gia được miễn phí một tên miền .biz.vn trong 3 năm, công dân từ 18 tới 23 tuổi được miễn phí một tên miền .id.vn [17]. Phí đăng ký hộ kinh doanh do địa phương đặt, chưa thấy mức chính thức nên lấy số cao hơn trong hai số gặp được.
+
+Số giờ công cũng là giả định. 40 giờ gồm 15 giờ làm kho câu và 25 giờ phỏng vấn, mời khách, chạy tay. 135 giờ gồm 37 giờ làm kho câu, 50 giờ dựng web và 48 giờ bán hàng, tức 2 giờ một tuần trong 24 tuần. Chưa kể 5 phút hỗ trợ mỗi khách.
+
+**Chia tiền thử làm hai chặng** để mất ít nhất nếu không ai mua:
+
+| Chặng | Chi gì | Tiền |
+|---|---|---:|
+| Trước khi mời | Duyệt 18 câu cho hai bài kiểm tra, đăng ký hộ kinh doanh | 667.480 |
+| Khi có 3 người trả tiền | Duyệt 42 câu luyện, mất khoảng 7 giờ của giáo viên | 1.044.120 |
+
+Phải hẹn giáo viên từ trước để kịp duyệt trong hai, ba ngày. Không kịp thì hoàn tiền cho khách.
 
 **Hoà vốn cả mùa:**
 
@@ -264,6 +284,7 @@ Gói 7 ngày phải bắt đầu ít nhất 7 ngày trước ngày thi, nên kho
 | 12/4 tới 5/5 | 6, thi 12-16/5 | 28/4 | 26% | |
 | 17/5 tới 8/6 | 7, thi 15-20/6 | 2/6 | 31% | Trùng tuần cuối ôn thi tốt nghiệp 11-12/6 [18] |
 
+- Đợt 8 thi từ 30/6, chỉ còn 21 tới 23/6 để bán nên không tính vào.
 - Ba khoảng cuối chiếm khoảng ba phần tư số đơn. Web chỉ cần xong trước giữa tháng 3. Hai đợt đầu dùng để học, không phải để kiếm tiền.
 - Điểm thường có khi đăng ký đợt sau sắp đóng hoặc đã đóng. Nên mời ngay sau ngày thi, đừng đợi có điểm.
 
@@ -273,11 +294,11 @@ Phần này đọc từ văn bản gốc, không thay cho luật sư hay kế to
 
 | Việc | Luật nói gì | Nên làm |
 |---|---|---|
-| Thuế | Doanh thu tới 1 tỷ đồng một năm thì không phải nộp thuế giá trị gia tăng và thu nhập cá nhân, từ 1/1/2026 [19]. Mức đó bằng khoảng 10.100 đơn | Vẫn phải gửi thông báo doanh thu [23]. Có khách trả tiền trong tháng 12/2026 thì hạn là 31/1/2027. Bắt đầu bán từ tháng 1/2027 thì hai hạn là 31/7/2027 và 31/1/2028 |
+| Thuế | Doanh thu tới 1 tỷ đồng một năm thì không phải nộp thuế giá trị gia tăng và thu nhập cá nhân, từ 1/1/2026 [19]. Mức đó bằng khoảng 10.100 đơn | Vẫn phải gửi thông báo doanh thu, báo cơ quan thuế mọi tài khoản và ví dùng để bán hàng, và ghi sổ kế toán [23]. Có khách trả tiền trong tháng 12/2026 thì hạn là 31/1/2027. Bắt đầu bán từ tháng 1/2027 thì hai hạn là 31/7/2027 và 31/1/2028 |
 | Đăng ký kinh doanh | Người làm dịch vụ thu nhập thấp được miễn, mức thấp do tỉnh đặt [24]. Chưa tìm thấy mức của Cần Thơ | Đăng ký hộ kinh doanh trước khi thu tiền cho chắc. Nộp ở cấp xã, có kết quả trong 3 ngày làm việc |
 | Dạy thêm | Dạy thêm thu tiền thì phải đăng ký kinh doanh, công khai học phí và được cha mẹ đồng ý [25]. Bộ Giáo dục và Đào tạo nói dạy online cũng tính [26]. Chưa thấy nơi nào nói về gói tự học máy chấm | Đừng gọi là lớp học hay gia sư, đừng có người giảng hằng ngày. Vẫn xin phụ huynh đồng ý. Hỏi Sở Giáo dục và Đào tạo |
 | Giáo viên duyệt câu hỏi | Giáo viên trường công không được quản lý, điều hành việc dạy thêm ngoài trường [25] | Chỉ thuê duyệt câu hỏi, không để đứng tên hay cùng làm chủ |
-| Trang web | Web có nút đặt hàng phải được xác nhận thông báo trước khi chạy, phản hồi trong 3 ngày làm việc. Mỗi năm báo cáo trước 15/2 [27] | Lúc bán qua Zalo và Google Form thì theo Claude chưa cần. Làm khi mở web |
+| Trang web | Web có nút đặt hàng phải được xác nhận thông báo trước khi chạy, phản hồi trong 3 ngày làm việc [27]. Web tự bán hàng dù không có nút đặt hàng vẫn phải công bố chủ web, chính sách bảo mật, cách khiếu nại, và báo cáo trước 15/2 hằng năm [31] | Lúc bán qua Zalo và Google Form thì theo Claude chưa cần. Làm khi mở web |
 | Dữ liệu học sinh | Dùng công cụ đặt ở nước ngoài để xử lý dữ liệu nhận ra được một người thì phải lập hồ sơ trong 60 ngày. Dữ liệu đã khử nhận dạng thì không còn là dữ liệu cá nhân [28] | Google Form và AI chỉ nhận mã học sinh, câu hỏi và đáp án. Tên và số điện thoại để riêng, không đưa vào Form. Không ghi lại từng lần bấm hay thời gian xem trang |
 | Luật AI | Danh mục rủi ro cao có ba mục về giáo dục, mục nào cũng kèm điều kiện: nội dung không kiểm soát trên quy mô lớn, chấm điểm làm căn cứ chính thức, theo dõi bằng sinh trắc học [20] | Theo Claude, gói này không thuộc mục nào. Tự ghi một trang phân loại và ghi rõ chỗ nào do AI viết |
 | Bản quyền đề | Được trích dẫn hợp lý, nhưng ngoại lệ đó không áp dụng cho việc làm tuyển tập [29] | Kho câu bán lấy tiền chỉ dùng câu tự viết hoặc có giấy phép |
@@ -306,8 +327,9 @@ Việc đáng hỏi người có chuyên môn nhất là **gói tự học máy 
 | 24/12 | Xin phép quản trị viên các nhóm. Tìm một giáo viên Toán nhận duyệt 60 câu | Không tìm được người duyệt trước 2/1 |
 | 25 hoặc 28/12 | Nộp hồ sơ hộ kinh doanh, có kết quả trong 3 ngày làm việc. Gửi câu hỏi về dạy thêm cho Sở Giáo dục và Đào tạo | |
 | 25 tới 28/12 | Đăng khảo sát sau giờ thi, lấy 15 phản hồi hợp lệ | |
-| 28/12 tới 3/1 | Phỏng vấn 3 tới 5 bạn. Chọn 2 hoặc 3 kiểu lỗi được nhắc nhiều nhất. Soạn và duyệt 60 câu | Hầu như không ai tự nhắc tới lỗi lặp lại |
+| 28/12 tới 3/1 | Phỏng vấn 3 tới 5 bạn. Chọn 2 hoặc 3 kiểu lỗi được nhắc nhiều nhất. Soạn 60 câu, duyệt trước 18 câu cho hai bài kiểm tra | Hầu như không ai tự nhắc tới lỗi lặp lại |
 | 28/12 tới 8/1 | Mời 10 người đúng đối tượng, giá thật 99.000đ. Bạn nào dưới 18 tuổi thì xin phụ huynh đồng ý | 0 tới 2 người trả đủ tiền |
+| Khi đủ 3 người trả tiền | Duyệt tiếp 42 câu luyện | |
 | 6 tới 14/1 | Chạy tay bằng Google Form và Zalo. Ghi giờ công từng khách | |
 | 18/1 tới 19/2 | Lặp lại với nhóm mới, vẫn làm tay | Dưới 5 trên 10 người mua, hoặc dưới 70% học đủ 5 ngày và giảm lỗi |
 | Tháng 2 tới giữa tháng 3 | Hai nhóm đều đạt thì mới làm web nhỏ và mở Railway Hobby | |
@@ -322,7 +344,7 @@ Việc đáng hỏi người có chuyên môn nhất là **gói tự học máy 
 
 ## Cách đo và cách kiểm
 
-- Token đo qua Claude Code với lời nhắc riêng của app, chưa đo qua API thật. Học sinh trong phép thử là giả lập.
+- Token đo qua Claude Code với lời nhắc riêng của app, chưa đo qua API thật. Học sinh trong phép thử là giả lập. Câu hỏi dùng để đo là 9 câu, 36 ý do Claude soạn, đáp án đã kiểm bằng phần mềm tính toán.
 - RAM và CPU đo trong Docker trên máy tính cá nhân, với app tối giản. App thật sẽ nặng hơn, nên các bảng tiền dùng mức chừa rộng.
 - Cách tính tiền, giá, kênh bán và nghiên cứu người dùng theo skill business-analyst và user-research, cùng bản công khai của ba bộ skill small-business, marketing và finance của Anthropic.
 - Bốn nghiên cứu con chạy qua đêm bằng sleepytoken: pháp lý và thuế, kho câu hỏi, tiền tìm khách, phản biện và mở rộng.
@@ -351,7 +373,7 @@ Việc đáng hỏi người có chuyên môn nhất là **gói tự học máy 
 20. [Quyết định 33/2026/QĐ-TTg, Công báo](https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/14/469951-1784024086_v1_1784024564_signed.pdf)
 21. [Cấu trúc đề tốt nghiệp từ 2025, Sài Gòn Giải Phóng](https://www.sggp.org.vn/bo-gd-dt-ban-hanh-cau-truc-dinh-dang-de-thi-tot-nghiep-thpt-tu-nam-2025-post729940.html)
 22. [Đề Toán tốt nghiệp 2026, Tiền Phong](https://tienphong.vn/dang-giai-de-thi-toan-thpt-2026-post1850604.tpo)
-23. [Nghị định 68/2026, điều 8 và 9](https://xdcs.cdnchinhphu.vn/446259493575335936/2026/3/6/68-2026-nd-cp-05032026-signed-17727673940151875228819.pdf), [Nghị định 141/2026 sửa ngưỡng](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/141-ndcp.signed.pdf)
+23. [Nghị định 68/2026, điều 8, 9 và 13](https://xdcs.cdnchinhphu.vn/446259493575335936/2026/3/6/68-2026-nd-cp-05032026-signed-17727673940151875228819.pdf), [Nghị định 141/2026 sửa ngưỡng](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/141-ndcp.signed.pdf)
 24. [Nghị định 168/2025, điều 82 và 99](https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2025-nd-cp-ve-dang-ky-doanh-nghiep-119250702175708554.htm)
 25. [Thông tư 29/2024 về dạy thêm, bản hợp nhất](https://xdcs.cdnchinhphu.vn/446259493575335936/2026/4/28/4-vbhn-bgddt-e8350-17773418629762066469264.pdf)
 26. [Dạy online là dạy thêm, Đại biểu Nhân dân](https://daibieunhandan.vn/thong-tu-29-day-online-la-day-them-phai-chiu-su-quan-ly-10359541.html)
@@ -359,3 +381,4 @@ Việc đáng hỏi người có chuyên môn nhất là **gói tự học máy 
 28. [Luật Bảo vệ dữ liệu cá nhân 91/2025, điều 2 và 20](https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45578/57730-1-2025971-97291-2025-qh15.pdf)
 29. [Luật Sở hữu trí tuệ, bản hợp nhất, điều 25](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/160-vbhn-vpqh.signed.pdf)
 30. [Giá tên miền bán lẻ, Sapo](https://sapo.vn/bang-gia-dang-ky-ten-mien.html)
+31. [Luật Thương mại điện tử 122/2025, điều 3, 11, 15 và 16](https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/27/122signed-17694826033991158478619.pdf)
