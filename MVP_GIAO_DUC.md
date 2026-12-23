@@ -1,10 +1,10 @@
 # MVP giáo dục có AI
 
-Cập nhật 23/12/2026. Viết tiếp [PAIN_POINTS.md](PAIN_POINTS.md), gộp bốn việc: đọc kết quả sleepytoken, quét các ngành khác, đào sâu mảng giáo dục có AI, rồi tìm ngách ôn thi mà cá nhân tự trả tiền. **Chưa phỏng vấn ai.** Điểm số và giá thử là nhận định, chưa kiểm chứng với khách. "Chưa thấy đối thủ" nghĩa là chưa thấy qua vài lượt tìm kiếm, không phải chắc chắn không có. Dấu \* là chỉ đọc tóm tắt kết quả tìm kiếm, chưa mở được trang gốc.
+Cập nhật 23/12/2026. Viết tiếp [PAIN_POINTS.md](PAIN_POINTS.md), gộp năm việc: đọc kết quả sleepytoken, quét các ngành khác, đào sâu mảng giáo dục có AI, tìm ngách ôn thi mà cá nhân tự trả tiền, rồi xem kỹ các web luyện V-SAT đang có. **Chưa phỏng vấn ai.** Điểm số và giá thử là nhận định, chưa kiểm chứng với khách. "Chưa thấy đối thủ" nghĩa là chưa thấy qua vài lượt tìm kiếm, không phải chắc chắn không có. Dấu \* là chỉ đọc tóm tắt kết quả tìm kiếm, chưa mở được trang gốc.
 
 ## Kết luận
 
-- **Nên thử trước: luyện thi V-SAT theo khối (14/20).** V-SAT là kỳ thi vào đại học làm trên máy tính, thi riêng từng môn. Web giúp học sinh sửa lỗi giữa hai đợt thi: làm Toán trước, rồi Hoá, nhắm học sinh miền Tây. Học sinh hoặc phụ huynh tự trả tiền, và khoảng 4 tuần là biết có bán được không.
+- **Nên thử trước: sửa lỗi V-SAT giữa hai đợt thi (13/20).** V-SAT là kỳ thi vào đại học làm trên máy tính, thi riêng từng môn. Đã có ít nhất 11 web luyện thi, nên không bán đề. Mình bán việc họ chưa làm: tìm lỗi hay lặp ở câu đúng/sai, giao câu luyện đúng lỗi đó, rồi đo lại. Bắt đầu với môn Toán, nhắm học sinh miền Tây. Điểm không cao nhất, nhưng học sinh hoặc phụ huynh tự trả tiền, và khoảng 4 tuần là biết có bán được không.
 - **Để sau: "Thực tập thật" (14/20).** Nhật ký thực tập cho trường nghề: doanh nghiệp xác nhận qua link, AI soạn câu hỏi để giảng viên hỏi miệng. Ý này có quy định mới từ 10/11/2026 [1] và ít đối thủ hơn, nhưng người trả tiền là trường nên khó bán.
 - **Nếu muốn bán cho giáo viên: "Trả bài bằng giọng nói" (13/20).** Web cho giáo viên dạy thêm Toán, Văn lớp 8-9. AI đặt câu hỏi từ bài vừa dạy, học sinh nói câu trả lời, giáo viên biết em nào hiểu thật. Chỗ hở hẹp, vì VieQuizz đã có gần hết các phần khác.
 - **Ngoài giáo dục:** Chốt phát sinh thầu nhà (17) và Báo cáo kiểm tra xe cho gara (16) vẫn cao điểm hơn, lại có khách dùng quanh năm. Nếu không quen thầy cô Toán nào, hoặc không gặp được học sinh miền Tây, thì nên làm thầu nhà trước.
@@ -50,7 +50,7 @@ Số liệu thêm:
 | Giải bài | Lượt đánh giá trên App Store Việt Nam: Gauth 147.803, AI Hay 127.402, Dicamon 86.568, QANDA 53.034. AI Hay đã gọi hơn 26 triệu USD [8] |
 | Soạn đề, chấm bài, phân tích lỗi cả lớp | VieQuizz từ miễn phí tới 1,9 triệu/tháng, đã có bảng học sinh cần chú ý và báo cáo phụ huynh do giáo viên duyệt [9]; Azota [10]; AI Ngữ Văn 199 nghìn/3 tháng, 699 nghìn/năm [11] |
 | Luyện nói với AI | THAYTRO.VN có giám khảo AI hỏi bằng giọng nói, nhưng cho thi nói IELTS, TOEIC, VSTEP [12] |
-| Chụp vở, sổ lỗi sai | Dora từ miễn phí tới 999 nghìn/30 ngày [13]; THAYTRO.VN 79 nghìn/tháng [14]; VieQuizz có sổ câu sai và nhắc ôn [9] |
+| Chụp vở, sổ lỗi sai | Dora từ miễn phí tới 1,49 triệu/30 ngày [13]; THAYTRO.VN 79 nghìn/tháng [14]; VieQuizz có sổ câu sai và nhắc ôn [9] |
 | Quản lý lớp học thêm | Khoảng 20 app trên App Store. Klassi, StuMana, Sổ Gia Sư, CenStu có gói miễn phí [15][16][17][18] |
 | Ngân hàng đề | mathstudy.vn có 155 đề, 3.350 câu nhưng đa số đề chỉ 0-11 lượt làm [19]. Thêm đề không phải điểm nghẽn |
 
@@ -77,19 +77,19 @@ Khách ở đây là học sinh hoặc phụ huynh, tự quyết và tự trả.
 
 | Ngách | Điểm | Tổng | Vì sao |
 |---|---|---|---|
-| V-SAT theo khối | 4/3/5/2 | **14** | Cần Thơ có 8 đợt một năm, trả tiền từng môn, bắt đầu chỉ cần giáo viên một môn |
 | Thi lại V-ACT (đánh giá năng lực TP.HCM) đợt 2 | 4/4/4/2 | **14** | Năm 2026 có 109.799 em thi cả hai đợt, điểm trung bình chỉ tăng từ 696,3 lên 713,7 [63]. Năm 2027 có kết quả đợt 1 ngày 10/4, thi lại ngày 23/5, nên mỗi năm chỉ bán được khoảng 6 tuần. Đề có cả tiếng Việt, tiếng Anh |
+| V-SAT theo khối | 4/3/5/1 | **13** | Cần Thơ có 8 đợt một năm, trả tiền từng môn, bắt đầu chỉ cần giáo viên một môn. Nhưng đã có ít nhất 11 web |
 | Môn Lí cho khối A, A1 (thi THPT) | 4/4/3/2 | **13** | 42,69% bài dưới 5 điểm; bài từ 8 điểm còn 7,86%, năm trước là 25,64% [64]. Nhưng khoá có sẵn rất nhiều |
 | Khối B (thi THPT) | 4/3/3/3 | **13** | Chỉ khoảng 47.200 em [65]; số đăng ký thi Sinh giảm từ 72.669 xuống 70.303 [66]. Phải soạn đủ ba môn |
 | Đánh giá năng lực Hà Nội (HSA) | 4/4/3/1 | **12** | Đông nhất: có web cho làm đề đầy đủ miễn phí [67], có khoá 4 triệu [68] |
 
-- V-SAT và V-ACT bằng điểm. Thử V-SAT trước vì có 8 đợt một năm để thử và sửa, V-ACT chỉ có 2.
-- Điểm "ít đối thủ" của V-SAT lúc đầu là 3, hạ xuống 2 sau khi thấy Tuyensinh247 cũng có [59].
+- V-ACT hơn V-SAT 1 điểm, tức là vẫn coi như ngang nhau. Thử V-SAT trước vì có 8 đợt một năm để thử và sửa, V-ACT chỉ có 2.
+- Điểm "ít đối thủ" của V-SAT lúc đầu là 3, xuống 2 khi thấy Tuyensinh247 cũng có [59], rồi xuống 1 khi đếm được 11 web.
 - Chưa chấm khối A2 (không tìm thấy số liệu) và khối C (lệch khỏi môn tự nhiên).
 
-## Luyện thi V-SAT theo khối (14/20)
+## Sửa lỗi V-SAT giữa hai đợt thi (13/20)
 
-- **Pain:** câu đúng/sai dễ mất điểm. Đúng 3 trong 4 ý chỉ được 3 trên 6 điểm [46], và dạng này chiếm 9 trong 25 câu của đề Toán, Lí, Hoá [50]. Muốn gỡ thì phải thi lại, đa số môn 170 nghìn mỗi lượt, không hoàn tiền [48]. Pain này suy ra từ cách chấm và lệ phí, chưa nghe từ thí sinh nào.
+- **Pain:** câu đúng/sai dễ mất điểm. Đúng 3 trong 4 ý chỉ được 3 trên 6 điểm [46], và dạng này chiếm 9 trong 25 câu của đề Toán, Lí, Hoá [50], tức 54 trên 150 điểm. Muốn gỡ thì phải thi lại, đa số môn 170 nghìn mỗi lượt, không hoàn tiền [48]. Thi THPT cũng chấm kiểu này, và một học sinh THPT ở TP.HCM nói: "Các bạn đều rất sợ phần đúng/sai" [69]. Chưa hỏi thí sinh V-SAT nào.
 - **Vì sao lúc này:**
   - Năm 2026 có 344.203 lượt bài thi, tăng 142% [45]. Toán 92.173, Hoá 49.098, Lí 42.964, Sinh 24.678 lượt, cộng lại khoảng 61% [46].
   - ĐH Cần Thơ có hơn 230.000 lượt môn thi, khoảng hai phần ba cả nước. Số lượt thí sinh ở đây tăng từ hơn 28.000 lên hơn 95.000 sau một năm [47].
@@ -97,29 +97,47 @@ Khách ở đây là học sinh hoặc phụ huynh, tự quyết và tự trả.
   - Thí sinh được thi nhiều lần và biết điểm ngay khi thi xong, trừ bài luận môn Văn [45].
   - Khối B có thêm đường vào ngành Y: năm 2026 ĐH Y Dược Cần Thơ nhận điểm V-SAT [51].
 - **Giải pháp:**
-  1. Học sinh làm một đề 25 câu có bấm giờ.
-  2. Web chỉ ra 3 dạng câu mất nhiều điểm nhất.
-  3. AI hỏi "vì sao em chọn ý này?" để biết em hổng kiến thức, nhầm công thức hay đọc sai đề.
-  4. AI ra câu cùng dạng với số khác. Phần mềm tính lại đáp án, giáo viên duyệt rồi mới cho làm.
-  5. Trước đợt thi sau, học sinh làm lại một đề để so điểm.
-- **Góc khác biệt:** chỗ khác chủ yếu bán đề hoặc khoá học. Ở đây bán việc sửa lỗi giữa hai đợt, và đo được bằng điểm lần thi sau.
-- **Chưa làm ở bản đầu:** app di động, video bài giảng, đủ 8 môn, kho đề lớn.
-- **Môn đầu tiên:** Toán, vì khối tự nhiên nào cũng cần. Sau đó là Hoá để phủ phần lớn khối A và B. Nếu quen thầy cô Lí hoặc Hoá hơn thì bắt đầu môn đó.
+  1. Học sinh chụp bài làm thử trên bất kỳ web hay đề giấy nào, chưa cần tài khoản. Nhờ vậy mình không phải xây kho đề.
+  2. AI hỏi "vì sao em chọn ý này?" rồi gom thành 2-3 lỗi hay lặp, như hổng kiến thức, nhầm công thức hay đọc sai đề.
+  3. Mỗi ngày học sinh làm 3-5 câu mới cùng lỗi, mất 10-15 phút. Phần mềm tính lại đáp án, giáo viên duyệt rồi mới giao.
+  4. Sát đợt thi sau, học sinh làm một bộ ngắn để so trước và sau.
+- **Vì sao bắt đầu từ câu đúng/sai:** một câu đang đúng 3 ý, sửa được ý còn lại là thêm 3 điểm. Ba câu như vậy là thêm 9 điểm.
+- **Góc khác biệt:** ba web xem được phần kết quả đều dừng ở lời giải hoặc làm lại cả đề. Mình làm phần sau đó.
+
+| Web của họ yếu ở đâu | Mình khắc phục |
+|---|---|
+| Sai xong không có bước tiếp. luyenthivsat.com thống kê được chuyên đề yếu nhưng không có bài luyện cho phần yếu đó (đọc từ mã trang công khai). luyendevsat.vn và lop12.com dừng ở điểm và lời giải [62][71] | Mỗi lỗi có ngay vài câu mới cùng lỗi |
+| AI của Thi Trên Máy Tính giải thích từng câu, khoảng 3 nghìn/câu [72]. Phần tiến độ chỉ có điểm dự đoán, biểu đồ điểm và môn yếu nhất [73] | Gom cả bài thành 2-3 lỗi, rồi đo lại đúng các lỗi đó |
+| Thi Trên Máy Tính, luyenthivsat.com, hocaz.vn bắt đăng nhập. Tuyensinh247 đòi họ tên và số điện thoại mới cho làm [59] | Gửi ảnh bài làm là có kết quả |
+| Thiếu đề Sinh: 8 web cộng lại có 12 đề, Toán có 51 | Để sau, nếu làm riêng khối B |
+
+- **Chưa làm ở bản đầu:** app di động, video bài giảng, đủ 8 môn, kho đề, phòng thi bấm giờ, thống kê theo chuyên đề. Ba thứ cuối đã có nơi làm với giá rẻ.
+- **Môn đầu tiên:** Toán, vì khối tự nhiên nào cũng cần và học sinh đã có sẵn bài làm trên web khác để gửi. Sau đó là Hoá để phủ phần lớn khối A và B. Sinh thiếu đề nhất nhưng cũng ít lượt thi nhất trong bốn môn. Nếu quen thầy cô Lí hoặc Hoá hơn thì bắt đầu môn đó.
 - **Ai trả:** học sinh hoặc phụ huynh.
-- **Giá thử:** 99 nghìn một môn mỗi đợt, rẻ hơn một lượt thi. Nếu bán được cho 1% số lượt thi bốn môn tự nhiên (208.913 lượt) thì được khoảng 207 triệu/năm, tức là vẫn nhỏ.
-- **Đối thủ:** ít nhất 8 nơi.
-  - Thi Trên Máy Tính bán đề 15 nghìn/lượt [55], có đề do AI tạo và giáo viên duyệt [56].
-  - hocthongminh.com bán khoá 499 nghìn/môn, có tự phân tích câu sai [57].
-  - toanlyhoa.vn bán khoá 2,5 triệu cho 5 môn [58].
-  - Tuyensinh247 cho thi thử miễn phí [59].
-  - Còn có hocaz.vn [60], SCA Edu [50], Trung tâm Thành Công ở Cần Thơ [61] và luyendevsat.vn [62].
-  - Chưa thấy HOCMAI bán khoá V-SAT, nhưng mới qua một lượt tìm.
+- **Giá thử:** 99 nghìn một môn mỗi đợt, rẻ hơn một lượt thi. Giá này chỉ đứng được khi bán việc sửa lỗi, vì luyenthivsat.com bán trọn đề một môn tới 31/7/2027 chỉ 39 nghìn [70]. Nếu bán được cho 1% số lượt thi bốn môn tự nhiên (208.913 lượt) thì được khoảng 207 triệu/năm, tức là vẫn nhỏ.
+- **Đối thủ:** ít nhất 11 web. Tám web có đề, đếm ngày 23/12/2026, tính cả đề minh hoạ trùng nhau:
+
+| Web | Giá | Toán | Lí | Hoá | Sinh |
+|---|---|---|---|---|---|
+| luyenthivsat.com [70] | 39 nghìn/môn, vài đề miễn phí | 17 | 1 | 16 | 1 |
+| Thi Trên Máy Tính [55][56] | Từ 15 nghìn/lượt, đề minh hoạ miễn phí | 7 | 2 | 3 | 3 |
+| hocaz.vn [60] | 25 nghìn/đề, đề đầu miễn phí | 6 | 6 | 6 | 3 |
+| luyendevsat.vn [62] | Theo mã in trong sách, vài đề miễn phí | 10 | 31 | 0 | 0 |
+| VietJack [74] | Gói cả web từ 199 nghìn | 5 | 10 | 10 | 0 |
+| Trung tâm Thành Công, Cần Thơ [78] | Miễn phí, chưa kể 15 đề riêng cho học viên | 4 | 4 | 4 | 4 |
+| Tuyensinh247 [59] | Miễn phí, phải để lại số điện thoại | 1 | 1 | 0 | 1 |
+| lop12.com [71] | Miễn phí | 1 | 0 | 0 | 0 |
+| **Cộng** | | **51** | **55** | **39** | **12** |
+
+- **Khoá học:** hocthongminh.com (cùng công ty với hocaz.vn) 499 nghìn/môn [57], Trung tâm Thành Công từ 400 nghìn/môn [61], SCA Edu 2 triệu/môn [75], toanlyhoa.vn 2,5 triệu cho 5 môn [58]. Gần ý của mình nhất là hocthongminh.com: quảng cáo tự phân tích câu sai rồi gợi ý bài giảng.
 - **Ràng buộc:**
   - AI cung cấp nội dung tự học mà dùng nguồn dữ liệu không kiểm soát, ở quy mô lớn, bị xếp vào nhóm rủi ro cao [36]. Nên chỉ dùng kho câu hỏi đã duyệt.
+  - Ảnh học sinh gửi chỉ dùng để tìm lỗi. Không đưa đề của web khác vào kho của mình.
   - Chỉ bám đề minh hoạ công khai. Đừng nhờ thí sinh chép lại đề, vì các trường dùng chung ngân hàng câu hỏi [46]. Không quảng cáo "đề thật" hay cam kết điểm.
 - **Có thể chết vì:**
+  - Bị chép nhanh. Dora đã có đề tương tự và tổng hợp lỗi, gói 199 nghìn/30 ngày [13]. mathstudy.vn đã có sổ câu sai và lộ trình theo ngày thi cho Toán THPT [19]. Chưa thấy hai bên này nhắc V-SAT, nhưng họ thêm vào là thành đối thủ ngay.
   - Từ 2028 mỗi chương trình đào tạo chỉ còn tối đa 2 phương thức tuyển sinh [52], nên trường có thể bỏ V-SAT. ĐH Sư phạm Thái Nguyên đã bỏ cho 2027 [53]; phương án 2027 của HUTECH và UEF chỉ nhắc V-ACT [54]. Bù lại, phần lớn câu hỏi dùng lại được cho thi THPT, vì cùng chương trình và cùng cách chấm đúng/sai [46].
-  - Học sinh thấy đề miễn phí là đủ. Người phụ trách kỳ thi cũng nói thí sinh không cần học khoá luyện riêng [45].
+  - Học sinh thấy đề miễn phí là đủ. Trên Thi Trên Máy Tính, hai đề AI miễn phí có 1.177 lượt thi, còn tám đề AI trả phí cộng lại chỉ 414 lượt (số web tự công bố) [76][77]. Người phụ trách kỳ thi cũng nói thí sinh không cần học khoá luyện riêng [45].
   - Học sinh thi xong là đi, mỗi năm phải tìm khách mới.
 
 ## Thực tập thật (14/20)
@@ -169,10 +187,10 @@ Khách ở đây là học sinh hoặc phụ huynh, tự quyết và tự trả.
 
 ## Cách thử, không cần code
 
-**Luyện thi V-SAT**
+**Sửa lỗi V-SAT**
 
-1. Ngày 25-27/12/2026, đợt 1 ở Cần Thơ: hỏi 15 bạn vừa thi. "Bạn sẽ thi lại môn nào? Mất điểm ở dạng câu nào? Đang trả tiền cho web hay lớp nào?" Không ở gần thì tìm trong các nhóm V-SAT trên mạng.
-2. Trước đợt 2 (15-17/1/2027, hạn đăng ký 5/1 [48]): tự tay kèm 10 bạn một môn, thu 99 nghìn trước. Dùng Google Form, AI soạn câu, một thầy cô duyệt.
+1. Ngày 25-27/12/2026, đợt 1 ở Cần Thơ: hỏi 15 bạn vừa thi. "Bạn sẽ thi lại môn nào? Mất điểm ở dạng câu nào? Đang trả tiền cho web hay lớp nào?" Xin ảnh bài làm thử, không xin đề thi thật, rồi trả lại 2-3 lỗi hay lặp, miễn phí. Không ở gần thì tìm trong các nhóm V-SAT trên mạng.
+2. Trước đợt 2 (15-17/1/2027, hạn đăng ký 5/1 [48]): tự tay kèm 10 bạn thi lại Toán, thu 99 nghìn trước. Mỗi ngày gửi 3-5 câu đúng/sai qua Google Form, AI soạn, một thầy cô duyệt.
 3. Sau đợt 2: so điểm hai lần thi của từng bạn.
 4. **Làm web** nếu ít nhất 5/10 bạn trả tiền và đa số tăng điểm. **Bỏ** nếu dưới 3 bạn trả. Ở khoảng giữa thì thử lại ở đợt 3 (26-28/2/2027).
 
@@ -228,9 +246,10 @@ Các ngành dưới đây chỉ đọc tóm tắt kết quả tìm kiếm, nên 
 
 - Học sinh, giáo viên hay trường có chịu trả tiền không. Đây là rủi ro lớn nhất.
 - Bao nhiêu người thực sự thi lại V-SAT. Con số hơn 95.000 của Cần Thơ là lượt, không phải số người.
-- Thí sinh V-SAT có than đúng chỗ câu đúng/sai không.
+- Thí sinh V-SAT có than đúng chỗ câu đúng/sai không. Mới có lời than của học sinh thi THPT [69].
 - Còn bao nhiêu trường nhận V-SAT năm 2027. Nhiều trường chưa công bố phương án.
-- Các web luyện V-SAT mới đọc trang giới thiệu, chưa dùng thử, chưa biết nơi nào bán chạy.
+- Phần kết quả của các web V-SAT cần tài khoản: Thi Trên Máy Tính, hocaz.vn, Tuyensinh247. Mới làm thử trọn đề trên luyendevsat.vn và lop12.com. Của luyenthivsat.com thì đọc từ mã trang công khai, chưa đăng nhập.
+- Web V-SAT nào bán chạy. Số lượt thi là họ tự công bố.
 - Độ chính xác khi nhận giọng trẻ em và giọng vùng miền.
 - Micro có chạy khi mở link web trong Zalo không. Zalo Mini App thì có hỗ trợ micro [44].
 - Nghiên cứu 26.000 học sinh mới đọc qua báo Tuổi Trẻ, chưa đọc bài gốc.
@@ -299,7 +318,7 @@ Các ngành dưới đây chỉ đọc tóm tắt kết quả tìm kiếm, nên 
 58. toanlyhoa.vn, khoá V-SAT: https://toanlyhoa.vn/khoa-hoc-dgnl-vsat/
 59. Tuyensinh247, thi thử V-SAT miễn phí: https://on.tuyensinh247.com/thi-thu/ky-thi-dgnl-vsat.html
 60. hocaz.vn, luyện V-SAT: https://hocaz.vn/luyen-thi-vsat
-61. Trung tâm Thành Công, khoá V-SAT ở Cần Thơ: https://thanhcongedu.vn/khoa-hoc
+61. Trung tâm Thành Công, khoá V-SAT ở Cần Thơ và học phí: https://thanhcongedu.vn/
 62. luyendevsat.vn: https://luyendevsat.vn/
 63. SVVN Tiền Phong, V-ACT 2026 và lịch 2027: https://svvn.tienphong.vn/ky-thi-danh-gia-nang-luc-dhqg-tp-hcm-nam-2027-co-gi-moi-post1898171.tpo
 64. Đại biểu Nhân dân, phổ điểm thi THPT 2026: https://daibieunhandan.vn/pho-diem-thi-tot-nghiep-thpt-2026-khong-con-mua-diem-10-nhieu-diem-duoi-trung-binh-10422151.html
@@ -307,3 +326,13 @@ Các ngành dưới đây chỉ đọc tóm tắt kết quả tìm kiếm, nên 
 66. Báo Chính phủ, số đăng ký thi THPT 2026 theo môn: https://baochinhphu.vn/thi-tot-nghiep-thpt-2026-xu-huong-tang-giam-so-thi-sinh-o-cac-mon-thi-102260506180458986.htm
 67. TiniQuiz, đề HSA miễn phí: https://tiniquiz.cloud/hsa-2027
 68. Empire, khoá HSA: https://empire.edu.vn/
+69. VnExpress, học sinh nói về cách chấm câu đúng/sai: https://vnexpress.net/thi-sinh-tam-tu-vi-cach-tinh-diem-trac-nghiem-moi-4813196.html
+70. luyenthivsat.com, gói môn học: https://luyenthivsat.com/packages
+71. lop12.com, thi thử V-SAT: https://lop12.com/lms/v-sat
+72. Thi Trên Máy Tính, AI giải thích câu sai: https://thitrenmaytinh.edu.vn/mam
+73. Thi Trên Máy Tính, theo dõi tiến độ: https://thitrenmaytinh.edu.vn/tinh-nang/tien-do
+74. VietJack, đề V-SAT: https://khoahoc.vietjack.com/trac-nghiem/danh-gia-nang-luc/mon-v-sat
+75. SCA Edu, khoá V-SAT 2027: https://hsca.edu.vn/tin-tuc/khoa-luyen-thi-v-sat-danh-gia-dau-vao-dai-hoc-tren-may-tinh-nam-2027
+76. Thi Trên Máy Tính, lượt thi các đề Toán: https://thitrenmaytinh.edu.vn/de-thi-vsat/toan
+77. Thi Trên Máy Tính, lượt thi các đề Tiếng Anh: https://thitrenmaytinh.edu.vn/de-thi-vsat/tieng-anh
+78. Trung tâm Thành Công, đề thi thử V-SAT: https://thanhcongedu.vn/thi-thu
